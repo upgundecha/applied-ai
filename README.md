@@ -30,6 +30,13 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [Beyond the model: Engineering AI infra with scientific judgement](https://medium.com/airbnb-engineering/beyond-the-model-engineering-ai-infra-with-scientific-judgement-371316d43261)
+* [Eval-driven development: Lessons from evaluating GenAI at scale](https://medium.com/airbnb-engineering/eval-driven-development-lessons-from-evaluating-genai-at-scale-e817e5ae5788)
+* [Personalizing Airbnb search by learning from the guest journey](https://medium.com/airbnb-engineering/personalizing-airbnb-search-by-learning-from-the-guest-journey-bcefd1915624)
+* [Academic publications & Airbnb Tech: 2025 year in review](https://medium.com/airbnb-engineering/academic-publications-airbnb-tech-2025-year-in-review-7d79f57d3b52)
+
 #### 2024
 
 * [Airbnb’s AI-powered photo tour using Vision Transformer](https://medium.com/airbnb-engineering/airbnbs-ai-powered-photo-tour-using-vision-transformer-e470535f76d4)
@@ -58,12 +65,33 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 * [Improving Deep Learning for Ranking Stays at Airbnb](https://medium.com/airbnb-engineering/improving-deep-learning-for-ranking-stays-at-airbnb-959097638bde)
 
+### Videos
+
+#### 2025
+
+* [Agentic coding at Airbnb](https://www.youtube.com/watch?v=o6oYc9-X9Iw)
+
+#### 2024
+
+* [Chronon: Airbnb's Open-Source Data Platform](https://www.youtube.com/watch?v=0wGLWWZuq6I)
+
 </details>
 
 <details>
   <summary>Algolia</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [How we developed AI Assist with Agent Studio](https://www.algolia.com/blog/product/how-we-developed-ai-assist-with-agent-studio)
+* [From search to agent: using the Algolia MCP to turn retrieval into action](https://www.algolia.com/blog/ai/from-search-to-agent-turning-retrieval-into-action)
+* [Building AI search: from prototype to production](https://www.algolia.com/blog/engineering/building-ai-search-from-prototype-to-production)
+
+#### 2025
+
+* [Our secret recipe for speed: From search-as-you-type to AI search](https://www.algolia.com/blog/engineering/our-secret-recipe-for-speed-from-search-as-you-type-to-ai-search)
+* [From months to minutes: Building production AI agents](https://www.algolia.com/blog/engineering/building-production-ai-agents)
 
 #### 2024
 
@@ -76,6 +104,12 @@ Numerous organizations frequently share their insights and expertise, encompassi
 #### 2023
 
 * [Feature Spotlight: Query Suggestions](https://www.algolia.com/blog/product/feature-spotlight-query-suggestions/)
+
+### Videos
+
+#### 2025
+
+* [Beyond documentation: When AI builds your search & discovery UI for you](https://www.youtube.com/watch?v=M3XaBP4aT1E)
 
 </details>
 
@@ -93,11 +127,28 @@ Numerous organizations frequently share their insights and expertise, encompassi
 <details>
   <summary>ANZ Bank</summary>
 
+### Blog Posts
+
+#### 2026
+
+* [BEHIND THE NUMBERS: AI in action at ANZ](https://www.anz.com.au/bluenotes/2026/November/ai-in-action-at-anz/)
+
+#### 2025
+
+* [How Llama helps drive engineering efficiency at a major Australian bank](https://ai.meta.com/blog/llama-helps-efficiency-anz-bank/)
+* [From AI couch potato to AI runner](https://www.anz.com.au/bluenotes/2025/march/hayes-artificial-intelligence-workforce/)
+
 ### Research Papers
 
 #### 2024
 
 * [The Impact of AI Tool on Engineering at ANZ Bank An Empirical Study on GitHub Copilot within Corporate Environment](https://arxiv.org/abs/2402.05636)
+
+### Videos
+
+#### 2024
+
+* [The Impact of AI Tool on Engineering at ANZ Bank an Empirical Study on GitHub Copilot](https://www.youtube.com/watch?v=7ARu1PmzeHg)
 
 </details>
 
@@ -106,9 +157,19 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [AI Agents Built for Teams: Shared Context and Transparency in Enterprise AI](https://asana.com/inside-asana/ai-agents-built-for-teams-context-transparency)
+
 #### 2024
 
 * [Asana supercharges work management with Claude](https://www.anthropic.com/customers/asana)
+
+### Videos
+
+#### 2026
+
+* [Building with Claude Managed Agents and Asana AI teammates](https://www.youtube.com/watch?v=BrpB-h1e--k)
 
 </details>
 
@@ -117,10 +178,20 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2025
+
+* [Introducing Test-Driven Vibe Development](https://medium.com/asos-techblog/introducing-test-driven-vibe-development-0effe6430691)
+
 #### 2024
 
 * [ASOS Tech GenAI Hack: Revolutionising requirements with GenAI](https://medium.com/asos-techblog/asos-gen-ai-hack-day-a-tale-of-innovation-b1583ab545dd)
 * [Transforming Recommendations at ASOS](https://medium.com/asos-techblog/transforming-recommendations-at-asos-254b95c6a07a)
+
+### Videos
+
+#### 2024
+
+* [AI Demand Forecasting at ASOS: Building a Scalable Machine Learning System to Forecast for Thousands](https://www.youtube.com/watch?v=LtsaU05mO-Q)
 
 </details>
 
@@ -150,6 +221,10 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [(Re)Building an AI-Ready data universe at BlaBlaCar](https://medium.com/blablacar/building-an-ai-ready-data-universe-at-blablacar-cb15fbc42020)
+
 #### 2023
 
 * [How we used machine learning to fight fraud at BlaBlaCar — Part 1](https://medium.com/blablacar/how-we-used-machine-learning-to-fight-fraud-at-blablacar-part-1-3b976c9dcdf6)
@@ -175,6 +250,11 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2025
+
+* [Behind the scenes of Canva's DesignDNA campaign](https://www.canva.dev/blog/engineering/behind-the-scenes-of-canvas-designdna-campaign/)
+* [Image replacement in Canva designs using reverse image search](https://www.canva.dev/blog/engineering/image-replacement-in-canva-designs-using-reverse-image-search/)
+
 #### 2024
 
 * [Canva’s AI-powered Magic Studio used 5 billion times and counting.](https://openai.com/index/canva/)
@@ -183,6 +263,12 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 * [Summarizing Post Incident Reviews with GPT-4](https://www.canva.dev/blog/engineering/summarise-post-incident-reviews-with-gpt4/)
 
+### Videos
+
+#### 2025
+
+* [Build for Speed: Lessons from Empowering GenAI Research at Canva](https://www.youtube.com/watch?v=qwAoBlRF494)
+
 </details>
 
 <details>
@@ -190,9 +276,19 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [Interviewing Engineers in the AI Era: Lessons from a Year of Rebuilding](https://www.coinbase.com/en-nl/blog/interviewing-engineers-in-the-ai-era-lessons-from-a-year-of-rebuilding)
+
 #### 2024
 
 * [Coinbase enhances customer support and operational efficiency with Claude](https://www.anthropic.com/customers/coinbase)
+
+### Videos
+
+#### 2026
+
+* [How Coinbase scaled AI to 1,000+ engineers](https://www.youtube.com/watch?v=tidINuXB7PA)
 
 </details>
 
@@ -201,10 +297,19 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [How two engineer side projects became the agent taking action inside Dropbox](https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox)
+* [How AI-assisted development helped us build the new Dropbox experience](https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience)
+* [How we used DSPy to turn AI evaluations into better responses in Dash chat](https://dropbox.tech/machine-learning/how-we-turned-ai-evaluations-into-better-responses-in-dash-chat)
+* [Introducing Nova, our internal platform for coding agents](https://dropbox.tech/machine-learning/introducing-nova-our-internal-platform-for-coding-agents)
+* [Using LLMs to amplify human labeling and improve Dash search relevance](https://dropbox.tech/machine-learning/llm-human-labeling-improving-search-relevance-dropbox-dash)
+
 #### 2025
 
+* [How Dash uses context engineering for smarter AI](https://dropbox.tech/machine-learning/how-dash-uses-context-engineering-for-smarter-ai)
+* [A practical blueprint for evaluating conversational AI at scale](https://dropbox.tech/machine-learning/practical-blueprint-evaluating-conversational-ai-at-scale-dash)
 * [Building Dash: How RAG and AI agents help us meet the needs of businesses](https://dropbox.tech/machine-learning/building-dash-rag-multi-step-ai-agents-business-users)
-* 
 
 #### 2024
 
@@ -226,12 +331,23 @@ Numerous organizations frequently share their insights and expertise, encompassi
 * [How image search works at Dropbox](https://dropbox.tech/machine-learning/how-image-search-works-at-dropbox)
 * [Cannes: How ML saves us $1.7M a year on document previews](https://dropbox.tech/machine-learning/cannes--how-ml-saves-us--1-7m-a-year-on-document-previews)
 
+### Videos
+
+#### 2026
+
+* [How to Stop Your AI Agents From Breaking with Josh Clemm, VP of Engineering at Dropbox](https://www.youtube.com/watch?v=cOGW1JE2BYI)
+* [Observing and improving AI at scale at Dropbox](https://www.youtube.com/watch?v=hLqdeuHk_hU)
+
 </details>
 
 <details>
   <summary>eBay</summary>
 
 ### Blog Posts
+
+#### 2025
+
+* [Scaling Large Language Models for e-Commerce: The Development of a Llama-Based Customized LLM](https://innovation.ebayinc.com/stories/scaling-large-language-models-for-e-commerce-the-development-of-a-llama-based-customized-llm-for-e-commerce/)
 
 #### 2024
 
@@ -257,6 +373,12 @@ Numerous organizations frequently share their insights and expertise, encompassi
 * [Improving Shopping Recommendations for Customers Through eBay’s Relevance Cascade Model](https://innovation.ebayinc.com/tech/engineering/improving-shopping-recommendations-for-customers-through-ebays-relevance-cascade-model/)
 * [Building a Deep Learning Based Retrieval System for Personalized Recommendations](https://innovation.ebayinc.com/tech/engineering/building-a-deep-learning-based-retrieval-system-for-personalized-recommendations/)
 
+### Videos
+
+#### 2025
+
+* [Keynote: AI Enabled Observability Explainers - We Actually Did Something With AI!](https://www.youtube.com/watch?v=j0AqGpC_pp4)
+
 </details>
 
 <details>
@@ -264,9 +386,23 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [Estée Lauder expands AI across its vast beauty business](https://news.microsoft.com/source/features/digital-transformation/estee-lauder-expands-ai-across-beauty-business/)
+
+#### 2025
+
+* [The Estée Lauder Companies and Microsoft Copilot Studio transform intelligence](https://www.microsoft.com/en/customers/story/23488-the-estee-lauder-companies-microsoft-copilot-studio)
+
 #### 2024
 
 * [Data-driven beauty: How The Estée Lauder Companies unlocks insights with ChatGP](https://openai.com/index/estee-lauder/)
+
+### Videos
+
+#### 2025
+
+* [Estée Lauder uses AI to transform personalization in beauty](https://www.youtube.com/watch?v=lYunplafp3c)
 
 </details>
 
@@ -274,6 +410,10 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>Etsy</summary>
 
 ### Blog Posts
+
+#### 2025
+
+* [Understanding Etsy’s Vast Inventory with LLMs](https://www.etsy.com/codeascraft/understanding-etsyas-vast-inventory-with-llms)
 
 #### 2024
 
@@ -296,6 +436,11 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>Expedia</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [The Quiet Tax on Machine Learning Teams](https://medium.com/expedia-group-tech/the-quiet-tax-on-machine-learning-teams-43d71bd539c7)
+* [Building the Operating Model for Agentic AI at Expedia Group](https://medium.com/expedia-group-tech/building-the-operating-model-for-agentic-ai-at-expedia-group-f7555fcce506)
 
 #### 2024
 
@@ -327,6 +472,15 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blogs
 
+#### 2026
+
+* [Migrating the GitHub Copilot runtime to Rust, using Copilot](https://blog.github.com/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/)
+* [Agent-driven development in Copilot Applied Science](https://github.blog/ai-and-ml/github-copilot/agent-driven-development-in-copilot-applied-science/)
+
+#### 2025
+
+* [How Copilot helps build the GitHub platform](https://github.blog/ai-and-ml/github-copilot/how-copilot-helps-build-the-github-platform/)
+
 #### 2024
 
 * [Unlocking the power of unstructured data with RAG](https://github.blog/2024-06-13-unlocking-the-power-of-unstructured-data-with-rag/)
@@ -353,6 +507,12 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 * [Exciting new GitHub features powering machine learning](https://github.blog/2022-11-22-exciting-new-github-features-powering-machine-learning/)
 
+### Videos
+
+#### 2026
+
+* [How we optimize GitHub Copilot for every new model](https://www.youtube.com/watch?v=JSC8eVojIWY)
+
 </details>
 
 <details>
@@ -360,10 +520,21 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [How to govern agentic AI, MCPs, and AI code assistants](https://about.gitlab.com/blog/govern-agentic-ai-mcps-code-assistants/)
+* [CI Expert and Data Analyst AI agents target development gaps](https://about.gitlab.com/blog/ci-expert-and-data-analyst-ai-agents-target-development-gaps/)
+
 #### 2024
 
 * [GitLab enhances productivity with Claude](https://www.anthropic.com/customers/gitlab-enterprise)
 * [Building GitLab with GitLab: A multi-region service to deliver AI features](https://about.gitlab.com/blog/2024/09/12/building-gitlab-with-gitlab-a-multi-region-service-to-deliver-ai-features/)
+
+### Videos
+
+#### 2026
+
+* [Agents at Work: How GitLab Is Redefining AI Adoption for Engineering Teams](https://www.youtube.com/watch?v=7u28_RocfaM)
 
 </details>
 
@@ -371,6 +542,11 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>GoDaddy</summary>
 
 ### Blogs
+
+#### 2026
+
+* [Building an AI Agent for Data Pipeline Creation](https://www.godaddy.com/resources/news/building-an-ai-agent-for-data-pipeline-creation)
+* [AI Adoption in Applied ML - A Human-centric Report](https://www.godaddy.com/resources/news/ai-adoption-in-applied-ml-a-human-centric-report)
 
 #### 2024
 
@@ -385,6 +561,11 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>Grab</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [Agent platform (Part 1): How we help Grab build and run AI agents at scale](https://engineering.grab.com/how-grab-builds-and-runs-ai-agents-at-scale)
+* [Palana (Part 2): Architecting isolation, identity, and auditability for AI agents](https://engineering.grab.com/part-2-palana-architecture)
 
 #### 2025
 
@@ -404,6 +585,12 @@ Numerous organizations frequently share their insights and expertise, encompassi
 * [Unveiling the process: The creation of our powerful campaign builder](https://engineering.grab.com/the-creation-of-our-powerful-campaign-builder)
 * [LLM-powered data classification for data entities at scale](https://engineering.grab.com/llm-powered-data-classification)
 
+### Videos
+
+#### 2026
+
+* [Transforming Grab's AI Platform with Ray | Grab | Ray Summit 2026](https://www.youtube.com/watch?v=J31qKbcT5BA)
+
 </details>
 
 <details>
@@ -421,6 +608,17 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>Instacart</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [Agentic Machine Learning Modeling at Instacart](https://tech.instacart.com/agentic-machine-learning-modeling-at-instacart-fb3ecd295ee7)
+* [From Scoring to Spelling: Rebuilding Ads Retrieval at Instacart](https://tech.instacart.com/from-scoring-to-spelling-rebuilding-ads-retrieval-at-instacart-cf36b4e8d1bb)
+* [Our Early Journey to Transform Instacart’s Discovery Recommendations with LLMs](https://tech.instacart.com/our-early-journey-to-transform-instacarts-discovery-recommendations-with-llms-cf4591a8602b)
+
+#### 2025
+
+* [Building The Intent Engine: How Instacart is Revamping Query Understanding with LLMs](https://company.instacart.com/tech-innovation/building-the-intent-engine-how-instacart-is-revamping-query-understanding-with-llms)
+* [Simplifying Large-Scale LLM Processing across Instacart with Maple](https://company.instacart.com/tech-innovation/simplifying-large-scale-llm-processing-across-instacart-with-maple)
 
 #### 2024
 
@@ -441,6 +639,16 @@ Numerous organizations frequently share their insights and expertise, encompassi
 * [The Next Era of Data at Instacart](https://tech.instacart.com/the-next-era-of-data-at-instacart-e081d8dfa162)
 * [How Instacart Modernized the Prediction of Real Time Availability for Hundreds of Millions of Items While Saving Costs](https://tech.instacart.com/how-instacart-modernized-the-prediction-of-real-time-availability-for-hundreds-of-millions-of-items-59b2a82c89fe)
 
+### Videos
+
+#### 2025
+
+* [How Instacart transformed its search and discovery using an LLM-driven approach](https://www.youtube.com/watch?v=PjaVHm_3Ljg)
+
+#### 2024
+
+* [How to Build AI Products Across B2B and B2C: Stories from Uber, Microsoft & Instacart](https://www.youtube.com/watch?v=vkMgCnkkqGg)
+
 </details>
 
 <details>
@@ -448,10 +656,26 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [The LinkedIn Generative AI Application Tech Stack: Personalization with Cognitive Memory Agent](https://www.linkedin.com/blog/engineering/ai/the-linkedin-generative-ai-application-tech-stack-personalization-with-cognitive-memory-agent)
+* [AI Helping Build Better AI: How Agents Accelerate Model Experimentation](https://www.linkedin.com/blog/engineering/ai/ai-helping-build-better-ai-how-agents-accelerate-model-experimentation)
+* [Contextual agent playbooks and tools: How LinkedIn gave AI coding agents organizational context](https://www.linkedin.com/blog/engineering/ai/contextual-agent-playbooks-and-tools-how-linkedin-gave-ai-coding-agents-organizational-context)
+
+#### 2025
+
+* [The LinkedIn Generative AI Application Tech Stack: Extending to Build AI Agents](https://www.linkedin.com/blog/engineering/generative-ai/the-linkedin-generative-ai-application-tech-stack-extending-to-build-ai-agents)
+
 #### 2024
 
 * [Enhancing LinkedIn’s security posture management with AI-driven insights](https://www.linkedin.com/blog/engineering/security/enhancing-linkedins-security-posture-management-with-ai-driven-insights)
 * [Under the hood: the tech behind the first agent from LinkedIn, Hiring Assistant](https://www.linkedin.com/blog/engineering/generative-ai/the-tech-behind-the-first-agent-from-linkedin-hiring-assistant)
+
+### Videos
+
+#### 2026
+
+* [500 Skills, Zero Fine-Tuning: LinkedIn's Playbook for AI Agents](https://www.youtube.com/watch?v=9wZpvF3QleU)
 
 </details>
 
@@ -460,11 +684,23 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2025
+
+* [Boosting Store Integration: MCP and Agentic IDEs for Mercado Libre Listings](https://medium.com/mercadolibre-tech/boosting-store-integration-mcp-and-agentic-ides-for-mercado-libre-listings-6bf616a914f2)
+* [Agentic IDEs and Model Context Protocol applied to Mercado Pago](https://medium.com/mercadolibre-tech/agentic-ides-and-model-context-protocol-applied-to-mercado-pago-fa47429894a9)
+* [Tale of a Prompt Development](https://medium.com/mercadolibre-tech/tale-of-a-prompt-development-c133081bca1e)
+
 #### 2024
 
 * [Mercado Libre introduces Verdi, an AI developer platform powered by GPT-4o](https://openai.com/index/mercado-libre/)
 * [Accelerating the AI-Driven Future with Data Governance at the Wheel](https://medium.com/mercadolibre-tech/accelerating-the-ai-driven-future-with-data-governance-at-the-wheel-a1d90b6b4b0b)
 * [Beyond the Hype: Real-World Lessons and Insights from Working with Large Language Models](https://medium.com/mercadolibre-tech/beyond-the-hype-real-world-lessons-and-insights-from-working-with-large-language-models-6d637e39f8f8)
+
+### Videos
+
+#### 2025
+
+* [Por Qué Mercado Libre Creó Su Propia Inteligencia Artificial: Entrevista al Director de Tecnología (Spanish)](https://www.youtube.com/watch?v=vPdz74saUGM)
 
 </details>
 
@@ -472,6 +708,10 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>Mercari</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [AI-Native Catalog Integration at Mercari with LLMs and a Prompt Generation Agent](https://engineering.mercari.com/en/blog/entry/20261110-ai-native-catalog-integration-at-mercari-with-llms-and-a-prompt-generation-agent/)
 
 #### 2025
 
@@ -497,7 +737,7 @@ Numerous organizations frequently share their insights and expertise, encompassi
 * [Improving Item Recommendation Accuracy Using Collaborative Filtering and Vector Search Engine](https://engineering.mercari.com/en/blog/entry/20230612-cf-similar-item/)
 * [Model management for client side ML powered by Firebase](https://engineering.mercari.com/en/blog/entry/20230417-model-management-for-client-side-ml-powered-by-firebase/)
 * [The Journey to Machine-Learned Re-ranking](https://engineering.mercari.com/en/blog/entry/20230101-the-journey-to-machine-learned-re-ranking/)
-* [Do We Need Engineers in a ChatGPT World?](https//engineering.mercari.com/en/blog/entry/20221215-do-we-need-engineers-in-a-chatgpt-world/)
+* [Do We Need Engineers in a ChatGPT World?](https://engineering.mercari.com/en/blog/entry/20221215-do-we-need-engineers-in-a-chatgpt-world/)
 
 </details>
 
@@ -510,6 +750,10 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 * Various AI/ML research papers submitted by Meta are available [here](https://ai.meta.com/results/?content_types%5B0%5D=publication)
 * [Meta AI blog](https://ai.meta.com/blog/)
+
+#### 2026
+
+* [From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta](https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/)
 
 #### 2024
 
@@ -545,6 +789,12 @@ Numerous organizations frequently share their insights and expertise, encompassi
 * [Asicmon: A platform agnostic observability system for AI accelerators](https://engineering.fb.com/2021/06/28/data-center-engineering/asicmon/)
 * [How machine learning powers Facebook’s News Feed ranking algorithm](https://engineering.fb.com/2021/01/26/ml-applications/news-feed-ranking/)
 
+### Videos
+
+#### 2026
+
+* [Operating Distributed Inference Systems at Scale](https://www.youtube.com/watch?v=7c9FSUVcXR0)
+
 </details>
 
 <details>
@@ -552,9 +802,21 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [Tuning AI agents for complex HR work at Microsoft](https://www.microsoft.com/insidetrack/blog/tuning-ai-agents-for-complex-hr-work-at-microsoft/)
+* [Governing AI agents at scale: Lessons from our journey at Microsoft](https://www.microsoft.com/insidetrack/blog/governing-ai-agents-at-scale-lessons-from-our-journey-at-microsoft/)
+* [CORPGEN advances AI agents for real work](https://www.microsoft.com/en-us/research/blog/corpgen-advances-ai-agents-for-real-work/)
+
 #### 2024
 
 * [Anatomy of a Copilot](https://www.microsoft.com/en-us/worklab/anatomy-of-a-copilot)
+
+### Videos
+
+#### 2026
+
+* [How Microsoft Digital uses AIOps to automate network incident resolution](https://www.youtube.com/watch?v=wI34WEZmrFg)
 
 </details>
 
@@ -568,6 +830,16 @@ Numerous organizations frequently share their insights and expertise, encompassi
 * [Morgan Stanley wealth management deploys GPT-4 to organize its vast knowledge base](https://openai.com/index/morgan-stanley/)
 * [Machine Learning Research](https://www.morganstanley.com/about-us/technology/machine-learning-research-team)
 
+### Videos
+
+#### 2025
+
+* [How Morgan Stanley deploys AI that actually works](https://www.youtube.com/watch?v=rpVcRSvX1n0)
+
+#### 2024
+
+* [Morgan Stanley reshapes the future of financial services with AI](https://www.youtube.com/watch?v=1uIUUVBrj0g)
+
 </details>
 
 <details>
@@ -575,11 +847,22 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [Building Shared Memory for AI Agents in Notion](https://www.notion.com/blog/building-shared-memory-for-ai-agents-in-notion)
+* [How Notion uses Custom Agents](https://www.notion.com/en-gb/blog/how-notion-uses-custom-agents)
+
 #### 2024
 
 * [Notion creates more intelligent workspaces with Claude](https://www.anthropic.com/customers/notion)
 * [AI is the new plastic](https://www.notion.so/blog/ai-is-the-new-plastic)
 * [Meet the new Notion AI. Get to know what it can do for you.](https://www.notion.so/blog/meet-the-new-notion-ai)
+
+### Videos
+
+#### 2026
+
+* [Spec-driven development: the AI engineering workflow at Notion](https://www.youtube.com/watch?v=pUHA_jNwuYE)
 
 </details>
 
@@ -587,6 +870,12 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>Nubank</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [From AI demos to real work: How Engineering and Operations learn side by side](https://building.nubank.com/from-ai-demos-to-real-work-how-engineering-and-operations-learn-side-by-side/)
+* [When AI skills become supply-chain dependencies](https://building.nubank.com/when-ai-skills-become-supply-chain-dependencies-2/)
+* [Building AI agents in practice with Clojure](https://building.nubank.com/building-ai-agents-in-practice-with-clojure/)
 
 #### 2025
 
@@ -597,12 +886,26 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 * [AI at Nubank: how one of the largest digital banks in the world uses artificial intelligence](https://building.nubank.com.br/ai-at-nubank-how-one-of-the-largest-digital-banks-in-the-world-uses-artificial-intelligence/)
 
+### Videos
+
+#### 2026
+
+* [SimulationMaxxing: How we ship agents 20× faster](https://www.youtube.com/watch?v=KMR_RBoCa4M)
+
+#### 2024
+
+* [Enhancing engineering workflows with AI (Clojure Conj 2024)](https://www.youtube.com/watch?v=oXlb1mITJHA)
+
 </details>
 
 <details>
   <summary>Scribd</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [Dual-Embedding Trust Scoring](https://tech.scribd.com/blog/2026/content-trust-score.html)
 
 #### 2024
 
@@ -614,6 +917,11 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>Slack</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [Building Context-Aware Slack Agents with MCP Server and Real-time Search (RTS) API](https://slack.dev/context-aware-agents-slack-mcp-server-real-time-search/)
+* [How We Rebuilt Slackbot](https://slack.com/blog/productivity/how-we-rebuilt-slackbot)
 
 #### 2024
 
@@ -627,6 +935,10 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>Slalom Build</summary>
 
 ### Blog Posts
+
+#### 2025
+
+* [Bringing structure to the unstructured: How TaskStream’s dynamic agents enable controlled agentic workflows](https://medium.com/slalom-build/bringing-structure-to-the-unstructured-how-taskstreams-dynamic-agents-enable-controlled-agentic-5673ead7527e)
 
 #### 2024
 
@@ -648,9 +960,19 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 ### Blog Posts
 
+#### 2026
+
+* [Sourcegraph MCP server and a cheaper model beat a Mythos-class model alone](https://sourcegraph.com/blog/sourcegraph-mcp-and-a-cheaper-model-beat-a-mythos-class-model-alone)
+
 #### 2024
 
 * [Sourcegraph enhances the intelligence and speed of their AI-powered coding assistant with Claude](https://www.anthropic.com/customers/sourcegraph)
+
+### Videos
+
+#### 2025
+
+* [Building AI Agents with Real ROI in the Enterprise SDLC: Bruno (Booking.com) & Beyang (Sourcegraph)](https://www.youtube.com/watch?v=UXOLprPvr-0)
 
 </details>
 
@@ -658,6 +980,11 @@ Numerous organizations frequently share their insights and expertise, encompassi
   <summary>Uber</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [Running a Software Factory Efficiently at Uber Scale](https://www.uber.com/by/en/blog/efficient-software-factory/)
+* [Solving the Identity Crisis for AI Agents](https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/)
 
 #### 2024
 
@@ -694,12 +1021,22 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 * [Applying Machine Learning in Internal Audit with Sparsely Labeled Data](https://www.uber.com/en-GB/blog/ml-internal-audit/)
 
+### Videos
+
+#### 2026
+
+* [Building Blocks for Uber’s Software Factory](https://www.youtube.com/watch?v=17-YSUHo6Lk)
+
 </details>
 
 <details>
   <summary>Walmart</summary>
 
 ### Blog Posts
+
+#### 2025
+
+* [Beyond code: Accelerating the development of our engineers](https://tech.walmart.com/content/walmart-global-tech/en_us/blog/post/cultivating-talent.html)
 
 #### 2024
 
@@ -726,12 +1063,27 @@ Numerous organizations frequently share their insights and expertise, encompassi
 
 * [Saving and Retrieving ML Models Using PySpark in Cloud Platform](https://medium.com/walmartglobaltech/saving-and-retrieving-ml-models-using-pyspark-in-cloud-platform-d8b1db9e91b1)
 
+### Videos
+
+#### 2024
+
+* [Hari Vasudev, Walmart | Supercloud 6 (Element AI platform)](https://www.youtube.com/watch?v=Mk8B-fTmECE)
+
 </details>
 
 <details>
   <summary>Wix</summary>
 
 ### Blog Posts
+
+#### 2026
+
+* [We Ran 250 AI Agent Evals to Find Out if Skills Beat Docs. The Answer Is More Complicated Than We Expected](https://www.wix.engineering/post/we-ran-250-ai-agent-evals-to-find-out-if-skills-beat-docs-the-answer-is-more-complicated-than-we-ex)
+
+#### 2025
+
+* [The art behind better AI: How we achieved a 46% speed boost and 23% cost reduction](https://www.wix.engineering/posts/the-art-behind-better-ai-how-we-achieved-a-46-speed-boost-and-23-cost-reduction)
+* [The 95% Breakthrough: Ditching RAG for MAG in Wix's AI-Powered Data Discovery](https://www.wix.engineering/posts/the-95-breakthrough-ditching-rag-for-mag-in-wix-s-ai-powered-data-discovery)
 
 #### 2024
 
@@ -742,6 +1094,12 @@ Numerous organizations frequently share their insights and expertise, encompassi
 * [Customizing LLMs for Enterprise Data Using Domain Adaptation: The Wix Journey](https://www.wix.engineering/post/customizing-llms-for-enterprise-data-using-domain-adaptation-the-wix-journey)
 * [SageMaker Batch Transform Unleashed: My Journey at Wix to Achieve Scalable ML](https://www.wix.engineering/post/sagemaker-batch-transform-unleashed-my-journey-at-wix-to-achieve-scalable-ml)
 * [Beyond Content Generation: AI-Based Layout Generation for Graphic Design](https://www.wix.engineering/post/beyond-content-generation-ai-based-layout-generation-for-graphic-design)
+
+### Videos
+
+#### 2025
+
+* [The GenAI Transformation at Wix](https://www.youtube.com/watch?v=Okc_o-_VUmQ)
 
 </details>
 
