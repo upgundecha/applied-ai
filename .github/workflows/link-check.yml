@@ -1,0 +1,61 @@
+name: Link Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    # Mondays at 01:17 UTC (09:17 Singapore time).
+    - cron: '17 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: link-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  link-check:
+    name: Check Markdown and YouTube links
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Prepare report directory
+        run: mkdir -p link-check-results
+
+      - name: Scan Markdown links with Lychee
+        id: lychee
+        uses: lycheeverse/lychee-action@8646ba30535128ac92d33dfc9133794bfdd9b411 # v2.8.0
+        with:
+          lycheeVersion: v0.24.2
+          args: >-
+            --verbose --no-progress --exclude-all-private
+            --max-concurrency 8 --max-retries 2 --retry-wait-time 3
+            --timeout 20 './**/*.md'
+          format: json
+          output: link-check-results/lychee.json
+          fail: false
+          jobSummary: false
+
+      - name: Classify failures and check YouTube metadata
+        if: ${{ always() && !cancelled() }}
+        env:
+          LYCHEE_EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+        run: python3 scripts/link_check_report.py
+
+      - name: Upload link audit reports
+        if: ${{ always() && !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-check-results
+          path: link-check-results/
+          retention-days: 30
+          if-no-files-found: error
