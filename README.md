@@ -740,6 +740,43 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Intuit</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Leading an AI-native engineering org: what changes for leaders when agents join the team](https://www.intuit.com/blog/innovative-thinking/tech-innovation/leading-ai-native-engineering-organization/)
+* [How Intuit transformed tax filing experiences for millions of consumers with AI/GenAI this tax season](https://www.intuit.com/blog/innovative-thinking/tech-innovation/how-intuit-transformed-tax-filing-experiences/)
+* [How Intuit empowers your favorite small businesses with enterprise AI](https://www.intuit.com/blog/innovative-thinking/tech-innovation/how-intuit-empowers-your-favorite-small-businesses-with-enterprise-ai/)
+
+#### 2025
+
+* [Vibe Coding in the Age of AI: Navigating the Future of Software Development 2.0](https://medium.com/intuit-engineering/vibe-coding-in-the-age-of-ai-navigating-the-future-of-software-development-2-0-f2497b1b8a41)
+* [A Platform-centric Approach to AI-assisted Code Generation at Intuit](https://medium.com/intuit-engineering/a-platform-centric-approach-to-ai-assisted-code-generation-at-intuit-03984a85558e)
+* [AI Security Essentials: Safeguarding Your RAG-based GenAI Applications](https://medium.com/intuit-engineering/ai-security-essentials-safeguarding-your-rag-based-genai-applications-a707a10ea666)
+* [Accelerating development velocity with major enhancements to GenOS](https://www.intuit.com/blog/innovative-thinking/accelerating-development-velocity-with-major-enhancements-to-genos/)
+* [Delivering 'Done-for-You' Agentic AI Experiences: Cash Flow Management in Production at Scale for Millions of Business Owners](https://www.intuit.com/blog/innovative-thinking/delivering-done-for-you/)
+* [AI-powered experiences take center stage at Intuit’s Global Engineering Days](https://www.intuit.com/blog/innovative-thinking/ai-powered-experiences-at-global-engineering-days/)
+
+#### 2024
+
+* [Intuit’s AI Research Program: Producing Concrete Results for Applied AI at Scale with LLMs](https://medium.com/intuit-engineering/intuits-ai-research-program-producing-concrete-results-for-applied-ai-at-scale-with-llms-9be755cac5b0)
+* [Enhancing LLMs with Synthetic Knowledge Ingestion: A Novel Approach from Intuit AI Research at EMNLP 2024](https://medium.com/intuit-engineering/enhancing-llms-with-synthetic-knowledge-ingestion-a-novel-approach-from-intuit-ai-research-at-01e8f02b9c46)
+* [Intuit’s Custom LLM Leaderboard: Optimizing Model Selection for Financial Use Cases](https://medium.com/intuit-engineering/intuits-custom-llm-leaderboard-optimizing-model-selection-for-financial-use-cases-ac08d467f8f3)
+* [How Intuit data analysts write SQL 2x faster with internal GenAI tool](https://medium.com/intuit-engineering/how-intuit-data-analysts-write-sql-2x-faster-with-internal-genai-tool-c3b9d482208a)
+* [Building a flexible platform for optimal use of LLMs](https://medium.com/intuit-engineering/building-a-flexible-platform-for-optimal-use-of-llms-33a389cedf49)
+
+#### 2023
+
+* [How to Accelerate Development Velocity in the GenAI Era? Build a GenOS.](https://medium.com/intuit-engineering/how-to-accelerate-development-velocity-in-the-genai-era-build-a-genos-e71ac2e17b82)
+* [Intuit Launches Open Source Stream Processing and AIOps Tools for AI-native Development](https://medium.com/intuit-engineering/intuit-launches-open-source-stream-processing-and-aiops-tools-for-ai-native-development-ea49f8963593)
+* [How to Streamline ML Model Deployment? Automated Sanity Checks.](https://medium.com/intuit-engineering/how-to-streamline-ml-model-deployment-automated-sanity-checks-64a23166fdc5)
+* [Democratizing AI to Accelerate ML Model Development in Weeks vs. Months](https://medium.com/intuit-engineering/democratizing-ai-to-accelerate-ml-model-development-in-weeks-vs-months-9e895e3239a9)
+
+</details>
+
+<details>
   <summary>LinkedIn</summary>
 
 ### Blog Posts
