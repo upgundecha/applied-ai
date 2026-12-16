@@ -554,6 +554,9 @@ The repository covers the lifecycle from experimentation to production: model de
 
 * [Pain2PR: from customer pain to a pull request](https://www.coinbase.com/blog/from-customer-pain-to-a-pull-request)
 * [Coinbase Security Proof of Work: Using AI to find and fix security bugs](https://www.coinbase.com/blog/coinbase-security-proof-of-work-using-ai-to-find-and-fix-security-bugs)
+* [Operating Inside the Guardrails: Scaling Governance with AI and Deterministic Policy](https://www.coinbase.com/blog/operating-inside-the-guardrails-scaling-governance-with-ai-and-deterministic-policy)
+* [Governance first: An architecture for AI agents in sensitive operations](https://www.coinbase.com/blog/governance-first-an-architecture-for-ai-agents-in-sensitive-operations)
+* [Part 3/3 Owning Intelligence Series: How Coinbase Built, Evaluated, and Post-Trained a Fraud Agent](https://www.coinbase.com/en-gb/blog/part-three-owning-intelligence-series)
 * [Part 2/3 Owning Intelligence Series: How Coinbase Built, Evaluated, and Post-Trained a Fraud Agent](https://www.coinbase.com/blog/part-two-owning-intelligence-series)
 * [Autopilot: engineering an agentic quality loop for support automation](https://www.coinbase.com/blog/autopilot-engineering-an-agentic-quality-loop-for-support-automation)
 * [Automating Risk Model Retrain Loop with Agentic Skills](https://www.coinbase.com/blog/automating-risk-model-retrain-loop-with-agentic-skills)
