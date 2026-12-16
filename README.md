@@ -558,6 +558,7 @@ The repository covers the lifecycle from experimentation to production: model de
 * [Governance first: An architecture for AI agents in sensitive operations](https://www.coinbase.com/blog/governance-first-an-architecture-for-ai-agents-in-sensitive-operations)
 * [Part 3/3 Owning Intelligence Series: How Coinbase Built, Evaluated, and Post-Trained a Fraud Agent](https://www.coinbase.com/en-gb/blog/part-three-owning-intelligence-series)
 * [Part 2/3 Owning Intelligence Series: How Coinbase Built, Evaluated, and Post-Trained a Fraud Agent](https://www.coinbase.com/blog/part-two-owning-intelligence-series)
+* [Part 1/3 Owning Intelligence Series: How Coinbase Built, Evaluated, and Post-Trained a Fraud Agent](https://www.coinbase.com/en-gb/blog/part-one-how-coinbase-built-evaluated-and-post-trained-a-fraud-agent)
 * [Autopilot: engineering an agentic quality loop for support automation](https://www.coinbase.com/blog/autopilot-engineering-an-agentic-quality-loop-for-support-automation)
 * [Automating Risk Model Retrain Loop with Agentic Skills](https://www.coinbase.com/blog/automating-risk-model-retrain-loop-with-agentic-skills)
 * [Interviewing Engineers in the AI Era: Lessons from a Year of Rebuilding](https://www.coinbase.com/en-nl/blog/interviewing-engineers-in-the-ai-era-lessons-from-a-year-of-rebuilding)
