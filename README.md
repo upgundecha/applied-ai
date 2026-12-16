@@ -38,6 +38,39 @@ The repository covers the lifecycle from experimentation to production: model de
 ## Organizations
 
 <details>
+  <summary>Abridge</summary>
+
+### Videos
+
+#### 2026
+
+* [Building AI for Healthcare — Interrupt 2026](https://www.youtube.com/watch?v=mxweSHetuN8)
+
+</details>
+
+<details>
+  <summary>Agentic AI Foundation</summary>
+
+### Videos
+
+#### 2026
+
+* [Build Systems, Not Code — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=ZD9-4fW2HhM)
+
+</details>
+
+<details>
+  <summary>AI Hero</summary>
+
+### Videos
+
+#### 2026
+
+* [Building Great Agent Skills: The Missing Manual — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=UNzCG3lw6O0)
+
+</details>
+
+<details>
   <summary>Airbnb</summary>
 
 ### Blog Posts
@@ -144,6 +177,18 @@ The repository covers the lifecycle from experimentation to production: model de
 
 * [Project Sid: Many-agent simulations toward AI civilization](https://fundamentalresearchlabs.com/blog/project-sid)
 * [Altera uses GPT-4o to build a new area of human collaboration](https://openai.com/index/altera/)
+
+</details>
+
+<details>
+  <summary>Amazon Web Services</summary>
+
+### Videos
+
+#### 2026
+
+* [Harness Engineering: Building the Production Cage for Powerful Domain Agents — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=gxVZ_1tuuq4)
+* [Using Spec-Driven Development for Production Workflows — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=IddXPepIAS4)
 
 </details>
 
@@ -269,6 +314,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Box</summary>
+
+### Videos
+
+#### 2026
+
+* [Agents In The Enterprise — Interrupt 2026](https://www.youtube.com/watch?v=agSRMrhNTf4)
+
+</details>
+
+<details>
   <summary>Brian Impact Foundation</summary>
 
 ### Blog Posts
@@ -286,6 +342,7 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [Building Pat, the AI Pocket Analyst Tool — Interrupt 2026](https://www.youtube.com/watch?v=lXZb21CfeIY)
 * [How Bridgewater Associates uses agentic SDLC to accelerate change (IND3326) — AWS re:Invent 2026](https://www.youtube.com/watch?v=1LcSWDKUtU0)
 
 </details>
@@ -359,6 +416,51 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Checkout.com</summary>
+
+### Videos
+
+#### 2026
+
+* [Your coding agent doesn’t always follow your rules — AI Engineer Europe 2026](https://www.youtube.com/watch?v=MpZzWMdmQCE)
+
+</details>
+
+<details>
+  <summary>Chime</summary>
+
+### Videos
+
+#### 2026
+
+* [Make Legal Write Your Evals — Interrupt 2026](https://www.youtube.com/watch?v=yQ2HCSSsqTc)
+
+</details>
+
+<details>
+  <summary>Cisco</summary>
+
+### Videos
+
+#### 2026
+
+* [Building Frontier CX Agents — Interrupt 2026](https://www.youtube.com/watch?v=McZgnvn-e84)
+* [Observing and Testing CX Agents — Interrupt 2026](https://www.youtube.com/watch?v=AqU_WyOdEyo)
+
+</details>
+
+<details>
+  <summary>Clay</summary>
+
+### Videos
+
+#### 2026
+
+* [Scaling GTM Agents — Interrupt 2026](https://www.youtube.com/watch?v=LmQtSORYPfw)
+
+</details>
+
+<details>
   <summary>Coinbase</summary>
 
 ### Blog Posts
@@ -384,6 +486,7 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [Building Developer Support Agents — Interrupt 2026](https://www.youtube.com/watch?v=py9d6zTl4Dc)
 * [How Coinbase scaled AI to 1,000+ engineers](https://www.youtube.com/watch?v=tidINuXB7PA)
 
 #### 2025
@@ -400,6 +503,28 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2025
 
 * [AWS re:Invent 2025 - Danske Bank's mainframe modernization with agentic AI](https://www.youtube.com/watch?v=kH4hA5gzVVk)
+
+</details>
+
+<details>
+  <summary>Databricks</summary>
+
+### Videos
+
+#### 2026
+
+* [The Production AI Playbook: Deploying Agents at Enterprise Scale — AI Engineer 2026](https://www.youtube.com/watch?v=ObTPqBGsEbA)
+
+</details>
+
+<details>
+  <summary>Datadog</summary>
+
+### Videos
+
+#### 2026
+
+* [Why Your Agent Disagrees With Itself — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=wEc9aG7cRQc)
 
 </details>
 
@@ -545,6 +670,13 @@ The repository covers the lifecycle from experimentation to production: model de
 
 * [Deep Learning for Search Ranking at Etsy](https://www.etsy.com/uk/codeascraft/deep-learning-for-search-ranking-at-etsy)
 
+### Videos
+
+#### 2026
+
+* [The Etsy Gifting Assistant: From Prototype to Production — Interrupt 2026](https://www.youtube.com/watch?v=CS5HojyZ5FE)
+* [What if the harness mattered more than the model? — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=2e9ANoOEn28)
+
 </details>
 
 <details>
@@ -583,6 +715,17 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2021
 
 * [Personalized Ranking Model for Lodging](https://medium.com/expedia-group-tech/personalized-ranking-model-for-lodging-5be43ae975fe)
+
+</details>
+
+<details>
+  <summary>Factory</summary>
+
+### Videos
+
+#### 2026
+
+* [The Software Factory: From Bug Report to Production Code — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=exiwa9QbQXI)
 
 </details>
 
@@ -662,6 +805,7 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [Building Interactive UIs in VS Code with MCP Apps — AI Engineer Europe 2026](https://www.youtube.com/watch?v=_xIwFcnHqp4)
 * [How we optimize GitHub Copilot for every new model](https://www.youtube.com/watch?v=JSC8eVojIWY)
 
 </details>
@@ -862,6 +1006,40 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>JPMorgan Chase</summary>
+
+### Videos
+
+#### 2026
+
+* [Building Jarvis: JPMC’s Agent Building Assembly Line — Interrupt NYC 2026](https://www.youtube.com/watch?v=VpHYPfvfy0o)
+
+</details>
+
+<details>
+  <summary>LangChain</summary>
+
+### Videos
+
+#### 2026
+
+* [Interrupt NYC: Opening Keynote — Interrupt NYC 2026](https://www.youtube.com/watch?v=950byF7njfw)
+* [How to Build Agents That Improve Over Time: Model, Harness, Context — Interrupt London 2026](https://www.youtube.com/watch?v=xy_7SzwsIjM)
+
+</details>
+
+<details>
+  <summary>LATAM Airlines</summary>
+
+### Videos
+
+#### 2026
+
+* [Intelligent Agents in Aviation — Interrupt 2026](https://www.youtube.com/watch?v=RnLCl3ilRgo)
+
+</details>
+
+<details>
   <summary>LinkedIn</summary>
 
 ### Blog Posts
@@ -887,6 +1065,7 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [60% Faster Time-to-Interview: Transforming Hiring with AI Agents with LangChain — Interrupt 2026](https://www.youtube.com/watch?v=LUemJGG2k4c)
 * [500 Skills, Zero Fine-Tuning: LinkedIn's Playbook for AI Agents](https://www.youtube.com/watch?v=9wZpvF3QleU)
 
 </details>
@@ -899,6 +1078,17 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2026
 
 * [LSEG: Scaling multi-agent AI with assurance on Amazon Bedrock (IND3341) — AWS re:Invent 2026](https://www.youtube.com/watch?v=8bpIlTdKZxg)
+
+</details>
+
+<details>
+  <summary>Lyft</summary>
+
+### Videos
+
+#### 2026
+
+* [Building Evals That Actually Matter in Production — Interrupt 2026](https://www.youtube.com/watch?v=UVeeNW_z068)
 
 </details>
 
@@ -1049,6 +1239,8 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [Production Evals For Agentic AI Systems — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=vljxQZfJ9wY)
+* [Deterministic Infra for Non-Deterministic AI Agents — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=APh1Vx0oLmQ)
 * [Operating Distributed Inference Systems at Scale](https://www.youtube.com/watch?v=7c9FSUVcXR0)
 
 </details>
@@ -1080,7 +1272,30 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [Your Agent Failed in Prod. Good Luck Reproducing It. — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=Lc8zRh9muoY)
 * [How Microsoft Digital uses AIOps to automate network incident resolution](https://www.youtube.com/watch?v=wI34WEZmrFg)
+
+</details>
+
+<details>
+  <summary>Monday.com</summary>
+
+### Videos
+
+#### 2026
+
+* [Building Deep Agent Sidekick — Interrupt 2026](https://www.youtube.com/watch?v=c2fLLS7np3Y)
+
+</details>
+
+<details>
+  <summary>MongoDB</summary>
+
+### Videos
+
+#### 2026
+
+* [AI System Design: From Idea to Production — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=T0HhO4YtTfE)
 
 </details>
 
@@ -1182,6 +1397,61 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>OpenAI</summary>
+
+### Videos
+
+#### 2026
+
+* [Harness Engineering: How to Build Software When Humans Steer, Agents Execute — AI Engineer Europe 2026](https://www.youtube.com/watch?v=am_oeAoUhew)
+
+</details>
+
+<details>
+  <summary>OpenClaw</summary>
+
+### Videos
+
+#### 2026
+
+* [Dark Factory: OpenClaw Ships Faster Than You Can Read the Diff — AI Engineer Europe 2026](https://www.youtube.com/watch?v=pmoDeA3RBZY)
+
+</details>
+
+<details>
+  <summary>OpenGov</summary>
+
+### Videos
+
+#### 2026
+
+* [Agents in Production: How OpenGov Built and Scaled OG Assist — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=4uFVSLgD2Q4)
+
+</details>
+
+<details>
+  <summary>Oracle</summary>
+
+### Videos
+
+#### 2026
+
+* [Total Recall: Agent Memory and Harness Engineering — AI Engineer 2026](https://www.youtube.com/watch?v=xs-ob87TTzg)
+
+</details>
+
+<details>
+  <summary>Orange</summary>
+
+### Videos
+
+#### 2026
+
+* [Orange's Agent Stack: Trusted Foundations, Evals, and Governance — Interrupt London 2026](https://www.youtube.com/watch?v=eCgau90RSq0)
+
+</details>
+
+<details>
   <summary>Paytm</summary>
 
 ### Videos
@@ -1193,6 +1463,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>PostHog</summary>
+
+### Videos
+
+#### 2026
+
+* [Self Driving Products: Product Signals to Pull Requests — AI Engineer Europe 2026](https://www.youtube.com/watch?v=zMiSRliEzv4)
+
+</details>
+
+<details>
   <summary>Prudential Financial</summary>
 
 ### Videos
@@ -1200,6 +1481,17 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2025
 
 * [AWS re:Invent 2025 - Building Prudential’s microagent platform with MCP and A2A on AWS (IND3302)](https://www.youtube.com/watch?v=9UTzSY40e9I)
+
+</details>
+
+<details>
+  <summary>Rippling</summary>
+
+### Videos
+
+#### 2026
+
+* [Lessons Learned Building Rippling AI — Interrupt 2026](https://www.youtube.com/watch?v=3lb_4OEOykc)
 
 </details>
 
@@ -1287,6 +1579,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Sonar</summary>
+
+### Videos
+
+#### 2026
+
+* [Building a Safe Software Factory — AI Engineer CODE Summit 2026](https://www.youtube.com/watch?v=c3Zw3I_aowU)
+
+</details>
+
+<details>
   <summary>Sourcegraph</summary>
 
 ### Blog Posts
@@ -1319,7 +1622,41 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [Building safe Payment Infrastructure for the autonomous economy — AI Engineer 2026](https://www.youtube.com/watch?v=KLSuFPj2ld0)
 * [How Stripe built an enterprise agent platform on Amazon Bedrock AgentCore (IND3342) — AWS re:Invent 2026](https://www.youtube.com/watch?v=A8AL5NI6fx0)
+
+</details>
+
+<details>
+  <summary>Tesco</summary>
+
+### Videos
+
+#### 2026
+
+* [We Cut 94% of AI Coding Tokens With a Local Code Index — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=dRmWYHuIJxM)
+
+</details>
+
+<details>
+  <summary>Tessl</summary>
+
+### Videos
+
+#### 2026
+
+* [Harness Engineering: How to Build a Software Factory — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=X6l4lpA0_NY)
+
+</details>
+
+<details>
+  <summary>Toyota</summary>
+
+### Videos
+
+#### 2026
+
+* [The Production System for Agents — Interrupt 2026](https://www.youtube.com/watch?v=nUNuNxMhwug)
 
 </details>
 
@@ -1380,6 +1717,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Vercel</summary>
+
+### Videos
+
+#### 2026
+
+* [The New Application Layer — AI Engineer Europe 2026](https://www.youtube.com/watch?v=XKup1pj-34M)
+
+</details>
+
+<details>
   <summary>Walmart</summary>
 
 ### Blog Posts
@@ -1420,6 +1768,17 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2024
 
 * [Hari Vasudev, Walmart | Supercloud 6 (Element AI platform)](https://www.youtube.com/watch?v=Mk8B-fTmECE)
+
+</details>
+
+<details>
+  <summary>Warp</summary>
+
+### Videos
+
+#### 2026
+
+* [Software Engineering Is Becoming Factory Engineering — AI Engineer 2026](https://www.youtube.com/watch?v=tUPPVhBBcoM)
 
 </details>
 
