@@ -1828,6 +1828,28 @@ The repository covers the lifecycle from experimentation to production: model de
 
 </details>
 
+## Conference Sources
+
+Official conference programs, recording libraries and YouTube channels for discovering technical talks on applied AI, agentic systems, AI SDLC, software factories and production AI engineering. Individual talks are listed under their presenting organizations above.
+
+### AWS re:Invent
+
+* [AWS re:Invent — Conference](https://reinvent.awsevents.com/)
+* [AWS Events — YouTube Channel](https://www.youtube.com/@AWSEventsChannel)
+
+### AI Engineer
+
+* [AI Engineer — Conference Series](https://ai.engineer/)
+* [AI Engineer World's Fair 2026](https://ai.engineer/worldsfair/2026)
+* [AI Engineer Europe 2026](https://ai.engineer/europe/2026)
+* [AI Engineer CODE Summit 2026](https://ai.engineer/code/2026)
+* [AI Engineer — YouTube Channel](https://www.youtube.com/@aidotengineer)
+
+### LangChain Interrupt
+
+* [LangChain Interrupt — Recording Library](https://interrupt.langchain.com/recordings)
+* [LangChain — YouTube Channel](https://www.youtube.com/@LangChain)
+
 ## Other Resources
 
 ### Case Studies from vendors and industry
