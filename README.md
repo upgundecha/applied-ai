@@ -2614,7 +2614,9 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ## Stargazers Over Time
 
-[![Stargazers over time](https://starchart.cc/upgundecha/applied-ai.svg?background=%23FFFFFF&axis=%23333333&line=%23139a15)](https://starchart.cc/upgundecha/applied-ai)
+[![Stargazers over time](https://api.star-history.com/chart?repos=upgundecha/applied-ai&type=date)](https://www.star-history.com/?repos=upgundecha%2Fapplied-ai&type=date)
+
+[View interactive star history](https://www.star-history.com/upgundecha/applied-ai/)
 
 ## License
 
