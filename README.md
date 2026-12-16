@@ -1523,6 +1523,9 @@ The repository covers the lifecycle from experimentation to production: model de
 * [Improving Item Recommendation Accuracy Using Collaborative Filtering and Vector Search Engine](https://engineering.mercari.com/en/blog/entry/20230612-cf-similar-item/)
 * [Model management for client side ML powered by Firebase](https://engineering.mercari.com/en/blog/entry/20230417-model-management-for-client-side-ml-powered-by-firebase/)
 * [The Journey to Machine-Learned Re-ranking](https://engineering.mercari.com/en/blog/entry/20230101-the-journey-to-machine-learned-re-ranking/)
+
+#### 2022
+
 * [Do We Need Engineers in a ChatGPT World?](https://engineering.mercari.com/en/blog/entry/20221215-do-we-need-engineers-in-a-chatgpt-world/)
 
 </details>
