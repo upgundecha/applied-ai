@@ -280,6 +280,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Bridgewater Associates</summary>
+
+### Videos
+
+#### 2026
+
+* [How Bridgewater Associates uses agentic SDLC to accelerate change (IND3326) — AWS re:Invent 2026](https://www.youtube.com/watch?v=1LcSWDKUtU0)
+
+</details>
+
+<details>
   <summary>Canva</summary>
 
 ### Blog Posts
@@ -309,6 +320,17 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2025
 
 * [Build for Speed: Lessons from Empowering GenAI Research at Canva](https://www.youtube.com/watch?v=qwAoBlRF494)
+
+</details>
+
+<details>
+  <summary>Capital One</summary>
+
+### Videos
+
+#### 2025
+
+* [AWS re:Invent 2025 - Building a Cloud-Native Risk Decisioning Platform for Resilience (AIM273)](https://www.youtube.com/watch?v=Fb5xRKJQcVo)
 
 </details>
 
@@ -363,6 +385,21 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2026
 
 * [How Coinbase scaled AI to 1,000+ engineers](https://www.youtube.com/watch?v=tidINuXB7PA)
+
+#### 2025
+
+* [AWS re:Invent 2025 - Scaling support, compliance, & productivity with conversational AI at Coinbase (IND3312)](https://www.youtube.com/watch?v=IkK6dSsC5fU)
+
+</details>
+
+<details>
+  <summary>Danske Bank</summary>
+
+### Videos
+
+#### 2025
+
+* [AWS re:Invent 2025 - Danske Bank's mainframe modernization with agentic AI](https://www.youtube.com/watch?v=kH4hA5gzVVk)
 
 </details>
 
@@ -546,6 +583,28 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2021
 
 * [Personalized Ranking Model for Lodging](https://medium.com/expedia-group-tech/personalized-ranking-model-for-lodging-5be43ae975fe)
+
+</details>
+
+<details>
+  <summary>Fidelity Investments</summary>
+
+### Videos
+
+#### 2025
+
+* [AWS re:Invent 2025 - Fidelity Investments: Text-to-SQL for data analytics at enterprise scale (IND3323)](https://www.youtube.com/watch?v=YA7Svfb0ttU)
+
+</details>
+
+<details>
+  <summary>FINRA</summary>
+
+### Videos
+
+#### 2026
+
+* [How FINRA automated dependency lifecycle management with AI agents (MAM224) — AWS re:Invent 2026](https://www.youtube.com/watch?v=YzqSGHAmilc)
 
 </details>
 
@@ -833,6 +892,39 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>LSEG</summary>
+
+### Videos
+
+#### 2026
+
+* [LSEG: Scaling multi-agent AI with assurance on Amazon Bedrock (IND3341) — AWS re:Invent 2026](https://www.youtube.com/watch?v=8bpIlTdKZxg)
+
+</details>
+
+<details>
+  <summary>Manchester Airports Group</summary>
+
+### Videos
+
+#### 2025
+
+* [AWS re:Invent 2025 - Manchester Airports Group: Scaling operations with Agentic AI & MCP (SPS327)](https://www.youtube.com/watch?v=G6UTse7QGNU)
+
+</details>
+
+<details>
+  <summary>Mastercard</summary>
+
+### Videos
+
+#### 2026
+
+* [Mastercard: Training a large transaction model on billions of transactions (IND394) — AWS re:Invent 2026](https://www.youtube.com/watch?v=YdVv19t_-fM)
+
+</details>
+
+<details>
   <summary>Mercado Libre</summary>
 
 ### Blog Posts
@@ -993,6 +1085,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Moody's</summary>
+
+### Videos
+
+#### 2025
+
+* [AWS re:Invent 2025 - Moody’s: Architecting a multi-agent system on AWS (IND3303)](https://www.youtube.com/watch?v=HC8jSzNmNpU)
+
+</details>
+
+<details>
   <summary>Morgan Stanley</summary>
 
 ### Blog Posts and Sites
@@ -1079,6 +1182,39 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Paytm</summary>
+
+### Videos
+
+#### 2026
+
+* [How Paytm powers millions of customer journeys with AI agents on AWS (IND3328) — AWS re:Invent 2026](https://www.youtube.com/watch?v=bWbUFbAdy5U)
+
+</details>
+
+<details>
+  <summary>Prudential Financial</summary>
+
+### Videos
+
+#### 2025
+
+* [AWS re:Invent 2025 - Building Prudential’s microagent platform with MCP and A2A on AWS (IND3302)](https://www.youtube.com/watch?v=9UTzSY40e9I)
+
+</details>
+
+<details>
+  <summary>Robinhood</summary>
+
+### Videos
+
+#### 2025
+
+* [AWS re:Invent 2025 - Fine-tuning models for accuracy and latency at Robinhood Markets (IND392)](https://www.youtube.com/watch?v=vQ8P-_u2tH4)
+
+</details>
+
+<details>
   <summary>Scribd</summary>
 
 ### Blog Posts
@@ -1116,6 +1252,12 @@ The repository covers the lifecycle from experimentation to production: model de
 * [Empowering Engineers with AI](https://slack.engineering/empowering-engineers-with-ai/)
 * [Balancing Old Tricks with New Feats: AI-Powered Conversion From Enzyme to React Testing Library at Slack](https://slack.engineering/balancing-old-tricks-with-new-feats-ai-powered-conversion-from-enzyme-to-react-testing-library-at-slack/)
 * [How We Built Slack AI To Be Secure and Private](https://slack.engineering/how-we-built-slack-ai-to-be-secure-and-private/)
+
+### Videos
+
+#### 2025
+
+* [AWS re:Invent 2025 - Slack securely powers internal AI dev tools with Bedrock and Strands (AIM3309)](https://www.youtube.com/watch?v=Zl4dRW31AoE)
 
 </details>
 
@@ -1167,6 +1309,17 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2025
 
 * [Building AI Agents with Real ROI in the Enterprise SDLC: Bruno (Booking.com) & Beyang (Sourcegraph)](https://www.youtube.com/watch?v=UXOLprPvr-0)
+
+</details>
+
+<details>
+  <summary>Stripe</summary>
+
+### Videos
+
+#### 2026
+
+* [How Stripe built an enterprise agent platform on Amazon Bedrock AgentCore (IND3342) — AWS re:Invent 2026](https://www.youtube.com/watch?v=A8AL5NI6fx0)
 
 </details>
 
@@ -1302,6 +1455,17 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2025
 
 * [The GenAI Transformation at Wix](https://www.youtube.com/watch?v=Okc_o-_VUmQ)
+
+</details>
+
+<details>
+  <summary>Yahoo Finance</summary>
+
+### Videos
+
+#### 2025
+
+* [AWS re:Invent 2025 - How Yahoo! Finance built research multi-agent systems with Gen AI (SPS321)](https://www.youtube.com/watch?v=Bw7H8PEiJrc)
 
 </details>
 
