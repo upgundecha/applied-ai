@@ -148,7 +148,7 @@ The repository covers the lifecycle from experimentation to production: model de
 * [Introducing AI Personalization (𝛽)](https://www.algolia.com/blog/product/introducing-ai-personalization/)
 * [How large-language models are changing ecommerce](https://www.algolia.com/blog/ai/llms-changing-ecommerce/)
 * [What does it mean for AI search to “understand” customers?](https://www.algolia.com/blog/ecommerce/ai-understands-customers/)
-* [The future of B2B is powered by AI. Here’s how to get started.](https://www.algolia.com/blog/ecommerce/the-future-of-b2b-is-powered-by-ai-heres-how-to-get-started/)
+* [The future of B2B is powered by AI. Here’s how to get started.](https://www.algolia.com/blog/ecommerce/the-future-of-b2b-is-powered-by-ai-here-s-how-to-get-started)
 * [The definitive guide to semantic search engines](https://www.algolia.com/blog/ai/the-definitive-guide-to-semantic-search-engines/)
 
 #### 2023
@@ -1565,7 +1565,7 @@ The repository covers the lifecycle from experimentation to production: model de
 * [Lazy is the new fast: How Lazy Imports and Cinder accelerate machine learning at Meta](https://engineering.fb.com/2024/01/18/developer-tools/lazy-imports-cinder-machine-learning-meta/)
 * [How Meta is advancing GenAI](https://engineering.fb.com/2024/01/11/ml-applications/meta-advancing-genai/)
 * [Serverless Jupyter Notebooks at Meta](https://engineering.fb.com/2024/06/10/data-infrastructure/serverless-jupyter-notebooks-bento-meta/)
-* [Building custom silicon for the future of AI](https://www.metacareers.com/life/building-custom-silicon-for-the-future-of-ai/?ref=engineering.fb.com)
+* [Inside the hardware and co-design of MTIA](https://engineering.fb.com/2024/08/22/ml-applications/meta-mtia-hardware-co-design/)
 
 #### 2023
 
