@@ -164,6 +164,18 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Alibaba Cloud</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Digital Employees or Digital Twins? Improving End-to-End Software Delivery in Practice](https://www.alibabacloud.com/blog/digital-employees-or-digital-twins-improving-end-to-end-software-delivery-in-practice_603694)
+* [Agents Are Here. Are You Ready to Build for Them?](https://www.alibabacloud.com/blog/agents-are-here--are-you-ready-to-build-for-them_603315)
+
+</details>
+
+<details>
   <summary>Altera.ai</summary>
 
 ### Blog Posts
@@ -301,6 +313,39 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2022
 
 * [Real-Time Personalisation of Search Results with Auto Trader's Customer Data Platform](https://engineering.autotrader.co.uk/2022/11/23/real-time-personalisation-of-search-results-with-auto-traders-customer-data-platform.html)
+
+</details>
+
+<details>
+  <summary>Back Market</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [AI Grading for Trade-In: Enabling Customers Through AI-Assisted Quality Assessments](https://engineering.backmarket.com/ai-grading-for-trade-in-enabling-customers-through-ai-assisted-quality-assessments-460312b7dbb2)
+
+</details>
+
+<details>
+  <summary>Baidu</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Agent Native: Reimagining AI Cloud Infrastructure (Chinese)](https://developer.baidu.com/article/detail.html?id=7116222)
+
+</details>
+
+<details>
+  <summary>Basecamp</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Hot Cell v1.0: Securing Active Storage in the age of AI](https://dev.37signals.com/hot-cell-1-0/)
 
 </details>
 
@@ -592,6 +637,22 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Dream11</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Engineering Features at Scale: Inside the Darwin Feature Store](https://medium.com/dreamlockerroom/engineering-features-at-scale-inside-the-darwin-feature-store-ed5928752e8a)
+* [Lumos: Inside Dream11’s Leap from Task-Based Models to Foundational Intelligence](https://medium.com/dreamlockerroom/lumos-inside-dream11s-leap-from-task-based-models-to-foundational-intelligence-9a52049737e2)
+
+#### 2025
+
+* [How AI is Making Dream11 Faster, Smarter and More Intuitive for 230M+ Users](https://medium.com/dreamlockerroom/how-ai-is-making-dream11-faster-smarter-and-more-intuitive-for-230m-users-5b9e3f22fea6)
+
+</details>
+
+<details>
   <summary>Dropbox</summary>
 
 ### Blog Posts
@@ -789,6 +850,19 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2026
 
 * [The Software Factory: From Bug Report to Production Code — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=exiwa9QbQXI)
+
+</details>
+
+<details>
+  <summary>Fastly</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [How to protect your MCP Server with Fastly](https://www.fastly.com/blog/how-to-protect-your-mcp-server-with-fastly)
+* [AI Agents on Fastly Compute: How It Works and What Makes It Secure](https://www.fastly.com/blog/ai-agents-fastly-compute-how-it-works-what-makes-it-secure)
+* [Give AI Agents the Markdown They Actually Want](https://quic.fastly.com/blog/give-ai-agents-markdown-they-actually-want)
 
 </details>
 
@@ -1032,6 +1106,18 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Grammarly</summary>
+
+### Blog Posts
+
+#### 2025
+
+* [Behind the scenes: What our machine learning interns built this summer](https://www.grammarly.com/blog/engineering/machine-learning-interns-2025/)
+* [How We Upgraded Our ML Infrastructure to Support Research and Experimentation](https://www.grammarly.com/blog/engineering/ml-infrastructure-research-experimentation/)
+
+</details>
+
+<details>
   <summary>Gumroad</summary>
 
 ### Blog Posts
@@ -1055,6 +1141,40 @@ The repository covers the lifecycle from experimentation to production: model de
 * [From Prompt to Classifier: A Production Case Study](https://engineering.gusto.com/from-prompt-to-classifier-a-production-case-study-8fbcaca9b1eb)
 * [Universal Document Processing at Gusto: From One-Off Parsers to a Self-Service Platform](https://engineering.gusto.com/universal-document-processing-at-gusto-from-one-off-parsers-to-a-self-service-platform-5be6c9764f09)
 * [It Takes a Village: Building Gusto’s First AI Risk Agent](https://engineering.gusto.com/it-takes-a-village-building-gustos-first-ai-risk-agent-2a6aee2e6297)
+
+</details>
+
+<details>
+  <summary>Halodoc</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [One Platform for Every AI Agent at Halodoc](https://blogs.halodoc.io/one-platform-for-all-ai-agents-at-haldoc/)
+* [DE Central: Halodoc’s AI Agent for Data, Pipelines, and Code](https://blogs.halodoc.io/building-de-central-one-ai-agent-for-halodocs-data-pipelines-and-code-2/)
+* [How to Test AI-Generated Code: Deterministic Agentic Testing](https://blogs.halodoc.io/deterministic-ai-agentic-testing-sentinel-mcp/)
+* [How We Ship Core Web Vitals Fixes with an Agentic Workflow](https://blogs.halodoc.io/no-green-no-mr-how-we-ship-core-web-vitals-fixes-with-an-agentic-workflow/)
+* [Automating Root Cause Analysis for CI/CD Failures Using AI at Halodoc](https://blogs.halodoc.io/automating-rca-for-ci-cd-failures-halodoc/)
+* [Scaling JDK 25 Migration with AI at Halodoc](https://blogs.halodoc.io/ai-powered-jdk-25-migration-at-scale-140-halodoc-java-microservices-zero-manual-file-edits-2/)
+* [How We Automated Angular Upgrades at Halodoc using AI](https://blogs.halodoc.io/angular-upgrades-using-ai-skill/)
+* [Automating Code Reviews with AI: How Halodoc Scaled Quality Across the Full Stack](https://blogs.halodoc.io/automating-code-reviews-with-ai-how-halodoc-scaled-quality-across-the-full-stack/amp/)
+
+#### 2025
+
+* [Automating MR Reviews: How Halodoc Reduced SQL Review Time Using AI](https://blogs.halodoc.io/automated-sql-merge-request-review-framework/)
+
+</details>
+
+<details>
+  <summary>Heroku</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Building AI-Powered Observability with Heroku Managed Inference and Agents](https://www.heroku.com/blog/building-ai-powered-observability-with-managed-inference-and-agents/)
+* [Code Execution Sandbox for Agents on Heroku](https://www.heroku.com/blog/code-execution-sandbox-for-agents-on-heroku/)
 
 </details>
 
@@ -1168,6 +1288,19 @@ The repository covers the lifecycle from experimentation to production: model de
 * [Intuit Launches Open Source Stream Processing and AIOps Tools for AI-native Development](https://medium.com/intuit-engineering/intuit-launches-open-source-stream-processing-and-aiops-tools-for-ai-native-development-ea49f8963593)
 * [How to Streamline ML Model Deployment? Automated Sanity Checks.](https://medium.com/intuit-engineering/how-to-streamline-ml-model-deployment-automated-sanity-checks-64a23166fdc5)
 * [Democratizing AI to Accelerate ML Model Development in Weeks vs. Months](https://medium.com/intuit-engineering/democratizing-ai-to-accelerate-ml-model-development-in-weeks-vs-months-9e895e3239a9)
+
+</details>
+
+<details>
+  <summary>JioCinema (JioHotstar)</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [20s to 4s: How Query Categorization Fixed Text2SQL at Scale](https://blog.hotstar.com/20s-to-4s-how-query-categorization-fixed-text2sql-at-scale-3c0e7d4ed452)
+* [What We Learned from Benchmarking Knowledge Bases for Coding Agents](https://blog.hotstar.com/what-we-learned-from-benchmarking-knowledge-bases-for-coding-agents-6bbdd9e53727)
+* [Beyond Imitation: Teaching AI to Speak Like a Character in Hindi](https://blog.hotstar.com/beyond-imitation-teaching-ai-to-speak-like-a-character-in-hindi-476bd33f049a)
 
 </details>
 
@@ -1755,6 +1888,19 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Picnic</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Building a Modular Demand Forecast: How We Made Testing New Ideas a Breeze](https://jobs.picnic.app/en/blogs/building-a-modular-demand-forecast-how-we-made-testing-new-ideas-a-breeze)
+* [The Architecture Behind AI Impact](https://jobs.picnic.app/en/blogs/the-architecture-behind-ai-impact)
+* [From Supplier to Doorstep: The Machine Learning Behind Your Delivery](https://jobs.picnic.app/en/blogs/from-supplier-to-doorstep-the-machine-learning-behind-your-delivery)
+
+</details>
+
+<details>
   <summary>Pinterest</summary>
 
 ### Blog Posts
@@ -1965,6 +2111,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>SoundCloud</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Vibe Coding with SoundCloud: Announcing New Docs for your Agents](https://developers.soundcloud.com/blog/vibe-coding-ai-agent-docs-self-serve-api-keys/)
+
+</details>
+
+<details>
   <summary>Sourcegraph</summary>
 
 ### Blog Posts
@@ -2060,6 +2217,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Teads</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [We Let AI Agents Orchestrate Our ML Experiments](https://medium.com/teads-engineering/we-let-ai-agents-orchestrate-our-ml-experiments-fc8606816fde)
+
+</details>
+
+<details>
   <summary>Tesco</summary>
 
 ### Videos
@@ -2078,6 +2246,19 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2026
 
 * [Harness Engineering: How to Build a Software Factory — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=X6l4lpA0_NY)
+
+</details>
+
+<details>
+  <summary>Tinder</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Agents That Prove Their Work: Inside Agentis, Tinder's AI Agent Platform](https://www.lifeattinder.com/blog/agents-that-prove-their-work-inside-agentis-tinders-ai-agent-platform)
+* [Merlin: The Tinder® Harness Around AI Coding Agents](https://lifeattinder.com/blog/merlin-the-tinder-harness)
+* [Undercover Agent: How We Built an AI That Tests Coverage While We Sleep](https://www.lifeattinder.com/blog/undercover-agent-how-we-built-an-ai-that-tests-coverage-while-we-sleep)
 
 </details>
 
@@ -2117,6 +2298,20 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2025
 
 * [AI at trivago: from experimentation to everyday impact](https://tech.trivago.com/post/2025-10-30-ai-at-trivago-from-experimentation-to-everyday-impact)
+
+</details>
+
+<details>
+  <summary>Twilio</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Build a Low-latency Voice AI Agent with Guardrails on Twilio and AWS](https://www.twilio.com/en-us/blog/developers/tutorials/integrations/blueprint-voice-ai-agent-guardrails-twilio-aws)
+* [How to Build a Production Voice AI agent: A Reference Architecture](https://www.twilio.com/en-us/blog/developers/best-practices/voice-ai-agent-reference-architecture)
+* [Build an Omni-Channel AI Agent with Twilio Agent Connect and Amazon Bedrock AgentCore](https://www.twilio.com/en-us/blog/developers/tutorials/integrations/ai-twilio-agent-connect-amazon-bedrock-agentcore)
+* [Introducing the Twilio MCP Server and Skills](https://www.twilio.com/en-us/blog/developers/introducing-twilio-mcp-skills)
 
 </details>
 
@@ -2254,6 +2449,22 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Wikimedia Foundation</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [From Overwhelming Lists to Bite-Sized Edits: Meet the Microtask Generator](https://diff.wikimedia.org/2026/03/23/from-overwhelming-lists-to-bite-sized-edits-meet-the-microtask-generator/)
+* [Semantic search: making it easier to find the information readers want](https://diff.wikimedia.org/2026/01/08/semantic-search-making-it-easier-to-find-the-information-readers-want/)
+
+#### 2025
+
+* [Our new AI strategy puts Wikipedia’s humans first](https://diff.wikimedia.org/2025/04/30/our-new-ai-strategy-puts-wikipedias-humans-first/)
+
+</details>
+
+<details>
   <summary>Wix</summary>
 
 ### Blog Posts
@@ -2296,6 +2507,21 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2025
 
 * [AWS re:Invent 2025 - How Yahoo! Finance built research multi-agent systems with Gen AI (SPS321)](https://www.youtube.com/watch?v=Bw7H8PEiJrc)
+
+</details>
+
+<details>
+  <summary>Yelp</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Training Orchestrator: Unifying Model Training at Yelp](https://engineeringblog.yelp.com/2026/07/training-orchestrator-unifying-model-training-at-yelp.html)
+
+#### 2025
+
+* [Search Query Understanding with LLMs: From Ideation to Production](https://engineeringblog.yelp.com/2025/02/search-query-understanding-with-LLMs.html)
 
 </details>
 
