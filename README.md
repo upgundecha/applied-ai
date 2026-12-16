@@ -8,7 +8,7 @@
 
 __Applied AI__ is a curated collection of real-world AI, machine learning and agentic AI engineering practices, architectures, use cases, and lessons learned from organizations building and operating AI-powered systems at scale.
 
-The repository covers the lifecycle from experimentation to production: model development, retrieval, autonomous and multi-agent systems, context and harness engineering, reusable agent skills, AI-native software delivery, evaluation, security, governance and operations. Resources are drawn from engineering blogs, research papers, technical conferences, meetups and first-hand implementation case studies, organized by company and publication year.
+The repository covers the lifecycle from experimentation to production: model development, retrieval, autonomous and multi-agent systems, context and harness engineering, reusable agent skills, AI-native software delivery (AI SDLC), evaluation, security, governance and operations. Resources are drawn from engineering blogs, research papers, technical conferences, meetups and first-hand implementation case studies, organized by company and publication year.
 
 ### Topics
 
@@ -29,7 +29,7 @@ The repository covers the lifecycle from experimentation to production: model de
 * Context Engineering and Agent Memory
 * Agent Skills and Tool Use
 * Model Context Protocol (MCP) and Agent-to-Agent Protocol (A2A)
-* Agentic Software Development Lifecycle (SDLC)
+* AI Software Development Lifecycle (AI SDLC) and Agentic SDLC
 * AI-Native Software Engineering and Software Factories
 * Spec-Driven Development
 * Agent Evaluation, Testing and Observability
@@ -297,6 +297,30 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2025
 
 * [Build for Speed: Lessons from Empowering GenAI Research at Canva](https://www.youtube.com/watch?v=qwAoBlRF494)
+
+</details>
+
+<details>
+  <summary>Careem</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [From the Everything App to the Everything Agent: Meet AskCareem](https://engineering.careem.com/tech/posts/from-the-everything-app-to-the-everything-agent-meet-askcareem)
+* [Agentic SDLC at Careem: Running the Software Life Cycle with AI Agents](https://engineering.careem.com/tech/posts/agentic-sdlc-at-careem-running-the-software-life-cycle-with-ai-agents)
+* [How Careem designed and rebuilt its data warehouse when AI Agents became the main users](https://engineering.careem.com/tech/posts/how-careem-designed-and-rebuilt-its-data-warehouse-when-ai-agents-became-the-main-users)
+* [From bloated warehouse to conversational analytics: What we learned at Careem](https://engineering.careem.com/tech/posts/from-bloated-warehouse-to-conversational-analytics-what-we-learned-at-careem)
+* [Building Careem’s Integrity Feature Platform (Part 1: The Foundation)](https://engineering.careem.com/tech/posts/building-careems-integrity-feature-platform-part-1-the-foundation)
+
+#### 2024
+
+* [Facial recognition to detect duplicate Captain accounts](https://engineering.careem.com/tech/posts/using-facial-recognition-technology-fraud-detection)
+* [Temporary holds: Leveraging machine learning models to reduce fraud](https://engineering.careem.com/tech/posts/temporary-holds-leveraging-machine-learning-models-to-reduce-fraud-while-improving-customer-experience)
+
+#### 2022
+
+* [AI and the super app: An interview with Careem’s SELIM TURKI](https://engineering.careem.com/tech/posts/ai-and-the-super-app-an-interview-with-careems-selim-turki)
 
 </details>
 
