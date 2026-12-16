@@ -20,6 +20,7 @@ describe('Checklist', function() {
       const expectedH2List = [
         '## Introduction',
         '## Organizations',
+        '## Conference Sources',
         '## Other Resources',
         '## Contributors',
         '## Contribute',

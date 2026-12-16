@@ -12,6 +12,8 @@ You may find the [Markdown Link Generator](https://chrome.google.com/webstore/de
 Ensure your pull request adheres to the following guidelines:
 
 - Make sure the high level list is alphabetically ordered
+- Within each organization, group blog posts, videos and research papers under their respective resource sections and publication-year headings (`#### YYYY`). List years in strictly descending order (latest first), with each year appearing only once per resource section.
+- Use the publication date of the linked resource, not the date embedded in its URL or the date it was added to this repository. Within a year, prefer newest-first order when publication dates are known.
 
 Thank you for your suggestions!
 
