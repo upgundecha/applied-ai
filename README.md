@@ -2557,6 +2557,15 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>WeBank</summary>
+
+### Technology Resources
+
+* [WeBank Technology Highlights — AI-native banking, AI infrastructure and governance](https://www.webank.com/en/characteristic/technology)
+
+</details>
+
+<details>
   <summary>Wikimedia Foundation</summary>
 
 ### Blog Posts
@@ -2707,6 +2716,10 @@ Following resources from AI vendors like OpenAI, Anthropic, and Databricks provi
 * [Databricks](https://www.databricks.com/customers/all)
 * [321 real-world gen AI use cases from the world's leading organizations](https://cloud.google.com/transform/101-real-world-generative-ai-use-cases-from-industry-leaders)
 * [ML and LLM system design: 500 case studies to learn from](https://www.evidentlyai.com/ml-system-design)
+
+### Videos pending verification
+
+* [Contributor-submitted video — title, organization and publication date pending verification](https://www.youtube.com/watch?v=6g5mShtIzHI)
 
 ## Contributors
 
