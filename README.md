@@ -2554,6 +2554,59 @@ The repository covers the lifecycle from experimentation to production: model de
 <details>
   <summary>Vercel</summary>
 
+### Blog Posts
+
+#### 2026
+
+* [Making the web agent-native with WebMCP](https://vercel.com/blog/making-the-web-agent-native-with-webmcp)
+* [The State of Production AI in 2026](https://vercel.com/blog/the-state-of-production-ai-in-2026)
+* [Agents are users, so your software needs evals](https://vercel.com/blog/agent-evals)
+* [Workflow SDK 5: built for production](https://vercel.com/blog/workflow-sdk-5)
+* [Introducing Vercel Schedules](https://vercel.com/blog/introducing-vercel-schedules)
+* [Introducing Virtual Models on AI Gateway](https://vercel.com/blog/ai-gateway-virtual-models)
+* [Making every harness durable](https://vercel.com/blog/making-every-harness-durable)
+* [Introducing Vercel Drives: persistent storage for agents](https://vercel.com/blog/introducing-vercel-drives-persistent-storage-for-agents)
+* [State of agent skills](https://vercel.com/blog/state-of-agent-skills)
+* [Compute that takes any shape](https://vercel.com/blog/fluid-compute-takes-any-shape)
+* [How our agents build on-brand pages with `design.md`](https://vercel.com/blog/how-our-agents-build-on-brand-pages-with-design-md)
+* [Introducing Run SDK: secure eval for your agents](https://vercel.com/blog/introducing-run)
+* [The end of credential sprawl for agents](https://vercel.com/blog/the-end-of-credential-sprawl-for-agents)
+* [Building a software factory for AI SDK](https://vercel.com/blog/building-a-software-factory-for-ai-sdk)
+* [A sandbox without a network boundary is only half a sandbox](https://vercel.com/blog/a-sandbox-without-a-network-boundary-is-only-half-a-sandbox)
+* [Introducing Agent Plugins](https://vercel.com/blog/introducing-agent-plugins)
+* [Teaching agents product design at Vercel](https://vercel.com/blog/teaching-agents-product-design-at-vercel)
+* [AI SDK 7](https://vercel.com/blog/ai-sdk-7)
+* [Introducing eve](https://vercel.com/blog/introducing-eve)
+* [Build knowledge agents without embeddings](https://vercel.com/blog/build-knowledge-agents-without-embeddings)
+* [Keeping community human while scaling with agents](https://vercel.com/blog/keeping-community-human-while-scaling-with-agents)
+* [How we built AEO tracking for coding agents](https://vercel.com/blog/how-we-built-aeo-tracking-for-coding-agents)
+* [Run untrusted code with Vercel Sandbox, now generally available](https://vercel.com/blog/vercel-sandbox-is-now-generally-available)
+* [AGENTS.md outperforms skills in our agent evals](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals)
+* [How we made v0 an effective coding agent](https://vercel.com/blog/how-we-made-v0-an-effective-coding-agent)
+
+#### 2025
+
+* [Stopping the slow death of internal tools](https://vercel.com/blog/stopping-the-slow-death-of-internal-tools)
+* [We removed 80% of our agent’s tools](https://vercel.com/blog/we-removed-80-percent-of-our-agents-tools)
+* [AI SDK 6](https://vercel.com/blog/ai-sdk-6)
+* [What we learned building agents at Vercel](https://vercel.com/blog/what-we-learned-building-agents-at-vercel)
+* [How AI Gateway runs on Fluid compute](https://vercel.com/blog/how-ai-gateway-runs-on-fluid-compute)
+* [Vercel Agent can now run AI investigations](https://vercel.com/blog/vercel-agent-can-now-run-ai-investigations)
+* [The second wave of MCP: Building for LLMs, not developers](https://vercel.com/blog/the-second-wave-of-mcp-building-for-llms-not-developers)
+* [AI Gateway: Production-ready reliability for your AI apps](https://vercel.com/blog/ai-gateway-is-now-generally-available)
+* [Building efficient MCP servers](https://vercel.com/blog/building-efficient-mcp-servers)
+* [Building secure AI agents](https://vercel.com/blog/building-secure-ai-agents)
+* [The no-nonsense approach to AI agent development](https://vercel.com/blog/the-no-nonsense-approach-to-ai-agent-development)
+* [Introducing the v0 composite model family](https://vercel.com/blog/v0-composite-model-family)
+* [Becoming an AI engineering company](https://vercel.com/blog/becoming-an-ai-engineering-company)
+
+#### 2024
+
+* [Eval-driven development: Build better AI faster](https://vercel.com/blog/eval-driven-development-build-better-ai-faster)
+* [Using the AI SDK to fix edge-case errors in our code](https://vercel.com/blog/using-the-ai-sdk-to-fix-edge-case-errors-in-our-code)
+* [How to build scalable AI applications](https://vercel.com/blog/how-to-build-scalable-ai-applications)
+* [Introducing AI SDK 3.0 with Generative UI support](https://vercel.com/blog/ai-sdk-3-generative-ui)
+
 ### Videos
 
 #### 2026
