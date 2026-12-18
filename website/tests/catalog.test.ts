@@ -1,7 +1,7 @@
 import {describe,it,expect} from 'vitest';
 import {readFileSync} from 'node:fs';
 import {buildCatalog,normalizedUrl,normalizeType,classifyTopics,slugify,type Config} from '../scripts/catalog';
-import {matchingResources,emptyFilters,rankTopics,paramsToFilters,filtersToParams,sortCompanies} from '../src/lib/filter';
+import {matchingResources,emptyFilters,rankTopics,paramsToFilters,filtersToParams,sortCompanies,companyDetailParams,resourceDetailFilters,resourceDetailParams,directoryReturnHref} from '../src/lib/filter';
 const json=(name:string)=>JSON.parse(readFileSync(new URL('../config/'+name+'.json',import.meta.url),'utf8'));
 const config:Config={topics:json('topics'),industries:json('industries'),companies:json('companies'),overrides:json('overrides')};
 const fixture=(body:string)=>'## Organizations\n\n'+body+'\n\n## Contributions\n- [Ignored](https://example.com/ignored)\n';
@@ -56,6 +56,26 @@ describe('filters',()=>{
   const valid={industries:['frontier-labs'],companies:['test'],topics:['rag'],types:['blog']};
   const f=paramsToFilters(new URLSearchParams('q=RAG&topics=rag&topics=invalid&types=blog&sort=resources'),valid);
   expect(f.topics).toEqual(['rag']);expect(paramsToFilters(filtersToParams(f),valid)).toEqual(f);
+ });
+ it('preserves matching resources and the full directory context on drill-down',()=>{
+  const f={...emptyFilters(),q:'labs',industries:['frontier-labs'],companies:['test'],topics:['rag','ai-agents'],types:['blog','video'],sort:'resources'};
+  const p=companyDetailParams(f,null);
+  const detail=resourceDetailFilters(p,company);
+  expect(matchingResources(company,detail,topics,industries)).toEqual(matchingResources(company,f,topics,industries));
+  expect(detail.types).toEqual(['blog','video']);
+  const changed=resourceDetailParams({...detail,topics:['rag'],types:['video']},p);
+  expect(directoryReturnHref('/applied-ai/',changed,company.industryIds)).toBe('/applied-ai/?'+filtersToParams(f)+'#explore');
+  const clear=resourceDetailParams(emptyFilters(),changed);
+  expect(clear.has('topics')).toBe(false);
+  expect(directoryReturnHref('/applied-ai/',clear,company.industryIds)).toBe('/applied-ai/?'+filtersToParams(f)+'#explore');
+ });
+ it('returns to the original industry directory and rejects unrelated return paths',()=>{
+  const f={...emptyFilters(),industries:['frontier-labs'],topics:['rag']};
+  const p=companyDetailParams(f,'frontier-labs');
+  expect(directoryReturnHref('/applied-ai/',p,company.industryIds)).toBe('/applied-ai/industry/frontier-labs/?topics=rag#explore');
+  expect(directoryReturnHref('/applied-ai/',new URLSearchParams('from=https://evil.example&back=topics=rag'),company.industryIds)).toBe('/applied-ai/#explore');
+  expect(directoryReturnHref('/applied-ai/',new URLSearchParams('from=home&back=//evil.example'),company.industryIds)).toBe('/applied-ai/?%2F%2Fevil.example=#explore');
+  expect(resourceDetailFilters(new URLSearchParams('type=video'),company).types).toEqual(['video']);
  });
  it('ranks selected topics first and sorts by matching counts',()=>{
   expect(rankTopics(company.resources,['rag'])[0]).toBe('rag');

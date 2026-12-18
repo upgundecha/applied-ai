@@ -13,7 +13,7 @@ const data={company:c,topicNames,industryNames};
 ---
 <Layout title={c.name+' engineering resources'} description={'Explore '+c.resources.length+' curated applied AI resources associated with '+c.name+'.'}>
  <section class="shell page-header company-header">
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={path()}>Home</a><span>/</span><a href={path()+'#explore'}>Companies</a><span>/</span><span>{c.name}</span></nav>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={path()}>Home</a><span>/</span><a href={path()+'#explore'} data-directory-return data-directory-home={path()}>Companies</a><span>/</span><span>{c.name}</span></nav>
   <div class="detail-heading company-detail-heading">
    <div class="detail-icon company-detail-icon" aria-hidden="true" style={'--hue:'+((c.name.charCodeAt(0)*17)%360)}>{c.logo?<img src={c.logo} alt="" width="72" height="72"/>:firstLetter(c.name)}</div>
    <div class="detail-identity"><h1>{c.name}<span class="accent">.</span></h1><div class="industry-links">{c.industryIds.map(i=><a href={industryPath(i)}>{industryNames[i]} <Icon name="arrow" size={13}/></a>)}</div>{c.description&&<p>{c.description}</p>}</div>
@@ -29,7 +29,7 @@ const data={company:c,topicNames,industryNames};
   </div>
   <div class="section-heading resource-heading"><div><h2>Resources</h2></div></div>
   <div class="resource-toolbar">
-   <div class="resource-tabs" role="group" aria-label="Resource type"><button data-resource-type="" type="button" aria-pressed="true">All <span>{c.resources.length}</span></button>{types.filter(t=>counts[t]).map(t=><button data-resource-type={t} type="button" aria-pressed="false">{labels[t]} <span>{counts[t]}</span></button>)}</div>
+   <div class="resource-tabs" role="group" aria-label="Resource types (select one or more)"><button data-resource-type="" type="button" aria-pressed="true">All <span>{c.resources.length}</span></button>{types.filter(t=>counts[t]).map(t=><button data-resource-type={t} type="button" aria-pressed="false">{labels[t]} <span>{counts[t]}</span></button>)}</div>
    <div class="resource-filter-controls"><label class="search-field"><Icon name="search" size={19}/><span class="sr-only">Search resources</span><input id="resource-search" type="search" placeholder="Search resources…" maxlength="300"/></label><MultiSelect name="topics" label="Topics" options={c.topicIds.map(id=>({value:id,label:topicNames[id]})).sort((a,b)=>a.label.localeCompare(b.label))}/><label class="year-control"><span class="sr-only">Publication year</span><select id="year-filter" aria-label="Publication year"><option value="">All years</option>{years.map(y=><option value={y??'undated'}>{y??'Undated'}</option>)}</select></label><button type="button" id="resource-reset" class="clear-all" hidden>Clear filters</button></div>
    <p id="resource-count" role="status" aria-live="polite">{c.resources.length} resources</p>
   </div>

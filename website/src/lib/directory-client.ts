@@ -1,4 +1,4 @@
-import { matchingResources, rankTopics, aggregateResources, sortCompanies, paramsToFilters, filtersToParams, type FilterCompany,type Filters } from './filter';
+import { matchingResources, rankTopics, aggregateResources, sortCompanies, paramsToFilters, filtersToParams, companyDetailParams, type FilterCompany,type Filters } from './filter';
 import {element,renderTopicCloud,enablePopovers,initFacetSearch,setFacetCount,TYPE_LABELS,typeCountLabel} from './ui';
 
 type Facet='industries'|'companies'|'topics'|'types';
@@ -48,6 +48,9 @@ export function initDirectory(){
  }
  function updateNode(node:HTMLElement,c:FilterCompany,matches:FilterCompany['resources']){
    const total=c.resources.length,n=matches.length;
+   const link=node.querySelector<HTMLAnchorElement>('a[href]')!;
+   const href=new URL(link.href);href.search=companyDetailParams(filters,data.fixedIndustry).toString();
+   link.href=href.href;if(node.hasAttribute('data-href'))node.dataset.href=href.href;
    node.querySelector('[data-count]')!.textContent=n.toLocaleString('en');
    node.querySelector('[data-count-label]')!.textContent=n===total?(n===1?'resource':'resources'):'of '+total+' resources';
    const breakdown=node.querySelector('[data-breakdown]')!;breakdown.replaceChildren();
