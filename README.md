@@ -1195,13 +1195,31 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [Personal Hubs for Ever-Changing Workflows](https://engineering.gusto.com/personal-hubs-for-ever-changing-workflows-54668cf37df4)
 * [The Case for AI Guardrails: How We Switched AI from Copy-Pasta to Building the Way We Want](https://engineering.gusto.com/the-case-for-ai-guardrails-how-we-switched-ai-from-copy-pasta-to-building-the-way-we-want-c4559b820e65)
+* [What Slash Commands Actually Do](https://engineering.gusto.com/what-slash-commands-actually-do-76cf4c288f5c)
 * [How Spec-Driven Development Shaped My New Way of Engineering](https://engineering.gusto.com/how-spec-driven-development-shaped-my-new-way-of-engineering-ee0acb6d02b4)
+* [Judgment-Based API Governance at Scale](https://engineering.gusto.com/judgment-based-api-governance-at-scale-43fe38e0dcb0)
+* [MCP, Explained by a Cat Plotting World Domination 😼](https://engineering.gusto.com/mcp-explained-by-a-cat-plotting-world-domination-80607945fcab)
+* [Eval-Driven Design Systems (Part 2)](https://engineering.gusto.com/eval-driven-design-systems-part-2-5b989d492281)
 * [Eval-Driven Design Systems (Part 1)](https://engineering.gusto.com/eval-driven-design-systems-8f781dc2dacb)
+* [The Model Isn't the Advantage: Five Decisions That Doubled Gusto Engineering's Throughput](https://gusto.com/company-news-ai-transformation-engineering)
 * [Storage Is the Missing Piece for Agent-Built Software](https://engineering.gusto.com/storage-is-the-missing-piece-for-agent-built-software-ede96ac7ac27)
 * [From Prompt to Classifier: A Production Case Study](https://engineering.gusto.com/from-prompt-to-classifier-a-production-case-study-8fbcaca9b1eb)
+* [Worth the Squeeze: How Agentic Workflows Make Large-Scale Refactors Justifiable](https://engineering.gusto.com/worth-the-squeeze-27ccf56777fa)
 * [Universal Document Processing at Gusto: From One-Off Parsers to a Self-Service Platform](https://engineering.gusto.com/universal-document-processing-at-gusto-from-one-off-parsers-to-a-self-service-platform-5be6c9764f09)
 * [It Takes a Village: Building Gusto’s First AI Risk Agent](https://engineering.gusto.com/it-takes-a-village-building-gustos-first-ai-risk-agent-2a6aee2e6297)
+
+#### 2025
+
+* [Is Traditional Machine Learning Dead? Comparing LLMs and Gradient Boosting](https://engineering.gusto.com/is-traditional-machine-learning-dead-comparing-llms-and-gradient-boosting-e1525a1979f9)
+* [Tackling AI Hallucinations in LLM Apps](https://engineering.gusto.com/tackling-ai-hallucinations-in-llm-apps-6d46692f8cac)
+* [The Evolution of Gus, Gusto’s AI-Powered Assistant](https://medium.com/@mr.murga/the-evolution-of-gus-gustos-ai-powered-assistant-c41ef9eb8563)
+
+#### 2024
+
+* [Tackling the Human Cost of R&D Tax Credit Qualification with AI-Powered Models](https://engineering.gusto.com/tackling-the-human-cost-of-r-d-tax-credit-qualification-with-ai-powered-models-d79b5beeaddb)
+* [Optimizing R&D Tax Credits](https://engineering.gusto.com/optimizing-r-d-tax-credits-50f38639ae6a)
 
 </details>
 
