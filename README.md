@@ -213,8 +213,38 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2026
 
 * [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+* [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+* [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations)
+* [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)
 * [Redesigning source control at Anthropic](https://www.anthropic.com/research/redesigning-source-control)
 * [How Anthropic runs large-scale code migrations with Claude Code](https://claude.com/resources/articles/ai-code-migration)
+* [How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude)
+* [An update on recent Claude Code quality reports](https://www.anthropic.com/research/april-23-postmortem)
+* [Scaling Managed Agents: Decoupling the brain from the hands](https://www.anthropic.com/research/managed-agents)
+* [How we built Claude Code auto mode: a safer way to skip permissions](https://www.anthropic.com/research/claude-code-auto-mode)
+* [Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps)
+* [Eval awareness in Claude Opus 4.6’s BrowseComp performance](https://www.anthropic.com/research/eval-awareness-browsecomp)
+* [Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/research/building-c-compiler)
+* [Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/research/infrastructure-noise)
+* [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+
+#### 2025
+
+* [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+* [Introducing advanced tool use on the Claude Developer Platform](https://www.anthropic.com/research/advanced-tool-use)
+* [Code execution with MCP: Building more efficient agents](https://www.anthropic.com/research/code-execution-with-mcp)
+* [Beyond permission prompts: making Claude Code more secure and autonomous](https://www.anthropic.com/research/claude-code-sandboxing)
+* [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills)
+* [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+* [A postmortem of three recent issues](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues)
+* [Writing effective tools for agents — with agents](https://www.anthropic.com/research/writing-tools-for-agents)
+* [Confidential Inference via Trusted Virtual Machines](https://www.anthropic.com/research/confidential-inference-trusted-vms)
+* [How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system)
+
+#### 2024
+
+* [Building effective agents](https://www.anthropic.com/research/building-effective-agents)
+* [Introducing Contextual Retrieval](https://www.anthropic.com/research/contextual-retrieval)
 
 </details>
 
@@ -1904,7 +1934,38 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2026
 
 * [How OpenAI’s Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/)
+* [Inside the Codex sandbox](https://openai.com/index/inside-the-codex-sandbox/)
+* [Securing persistent agents like OpenClaw at OpenAI](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai)
+* [Scaling Git at OpenAI](https://openai.com/index/scaling-git-at-openai/)
+* [Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)](https://openai.com/index/scaling-storage-one-billion-users-part-two/)
+* [Maintaining software with the GPT-6 family](https://developers.openai.com/blog/maintaining-software-with-the-gpt-6-family)
+* [Rapidly scaling online storage to serve over 1 billion ChatGPT users](https://openai.com/index/scaling-storage-one-billion-users-part-one/)
 * [Automating repetitive work at OpenAI with Codex](https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex)
+* [Codex as a platform: build on the open agent harness](https://developers.openai.com/blog/codex-as-a-platform)
+* [How we built a realtime system for responsive voice AI in six months](https://openai.com/index/continuous-voice-interaction-with-gpt-live/)
+* [Separating signal from noise in coding evaluations](https://openai.com/index/separating-signal-from-noise-coding-evaluations/)
+* [Building self-improving tax agents with Codex](https://openai.com/index/building-self-improving-tax-agents-with-codex/)
+* [Building a safe, effective sandbox to enable Codex on Windows](https://openai.com/index/building-codex-windows-sandbox/)
+* [Running Codex safely at OpenAI](https://openai.com/index/running-codex-safely/)
+* [How OpenAI delivers low-latency voice AI at scale](https://openai.com/index/delivering-low-latency-voice-ai-at-scale/)
+* [An open-source spec for Codex orchestration: Symphony](https://openai.com/index/open-source-codex-orchestration-symphony/)
+* [Speeding up agentic workflows with WebSockets in the Responses API](https://openai.com/index/speeding-up-agentic-workflows-with-websockets/)
+* [Designing AI agents to resist prompt injection](https://openai.com/index/designing-agents-to-resist-prompt-injection/)
+* [Run long horizon tasks with Codex](https://developers.openai.com/blog/run-long-horizon-tasks-with-codex)
+* [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)
+* [Shell + Skills + Compaction: Tips for long-running agents that do real work](https://developers.openai.com/blog/skills-shell-tips)
+* [Unlocking the Codex harness: how we built the App Server](https://openai.com/index/unlocking-the-codex-harness/)
+* [15 lessons learned building ChatGPT Apps](https://developers.openai.com/blog/15-lessons-building-chatgpt-apps)
+* [Inside OpenAI’s in-house data agent](https://openai.com/index/inside-our-in-house-data-agent/)
+* [Unrolling the Codex agent loop](https://openai.com/index/unrolling-the-codex-agent-loop/)
+* [Scaling PostgreSQL to power 800 million ChatGPT users](https://openai.com/index/scaling-postgresql/)
+* [How OpenAI uses Codex](https://openai.com/business/learn/how-openai-uses-codex/)
+
+#### 2025
+
+* [Continuously hardening ChatGPT Atlas against prompt injection](https://openai.com/index/hardening-atlas-against-prompt-injection/)
+* [How we built OWL, the new architecture behind our ChatGPT-based browser, Atlas](https://openai.com/index/building-chatgpt-atlas/)
+* [Building OpenAI with OpenAI](https://openai.com/index/building-openai-with-openai/)
 
 ### Videos
 
