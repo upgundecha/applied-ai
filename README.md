@@ -2426,10 +2426,12 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [Uber SWE Benchmark (title and publication date pending verification)](https://www.uber.com/us/en/blog/uber-swe-benchmark/)
 * [From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber](https://www.uber.com/in/en/blog/ai-vibe-coding/)
-* [Securing AI Agents: Lessons From Real-World Deployment](https://www.uber.com/us/en/blog/securing-ai-agents/)
 * [How Uber Evals 1 Million Agent Skill Invocations a Month](https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/)
+* [Securing AI Agents: Lessons From Real-World Deployment](https://www.uber.com/us/en/blog/securing-ai-agents/)
 * [Scaling AI in Legal: Building Uber’s Redlining Agent](https://www.uber.com/us/en/blog/building-ubers-redlining-agent/)
+* [Designing MCP Gateway Uber's MCP Management Platform](https://www.uber.com/in/en/blog/designing-mcp-gateway/)
 * [Running a Software Factory Efficiently at Uber Scale](https://www.uber.com/by/en/blog/efficient-software-factory/)
 * [Solving the Identity Crisis for AI Agents](https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/)
 * [Lessons from Building a First-Pass AI PRD Reviewer at Uber](https://www.uber.com/us/en/blog/first-pass-prd/)
