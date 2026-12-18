@@ -1,0 +1,18 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Directory from '../../components/Directory.astro';
+import {industryStats,industryCompanies,path,topicNames} from '../../lib/catalog';
+import {topicRank} from '../../../scripts/catalog.ts';
+import Icon from '../../components/Icon.astro';
+export function getStaticPaths(){return industryStats.map(industry=>({params:{slug:industry.id},props:{industry}}));}
+const {industry}=Astro.props;const companies=industryCompanies(industry.id);const unique=[...new Map(companies.flatMap(c=>c.resources).map(r=>[r.url,r])).values()];const topics=topicRank(unique);
+---
+<Layout title={industry.name} description={industry.description}>
+ <section class="shell page-header industry-header">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={path()}>Home</a><span>/</span><a href={path('industries/')}>Industries</a><span>/</span><span>{industry.name}</span></nav>
+  <div class="detail-heading"><div class="detail-icon"><Icon name="layers" size={32}/></div><div><h1>{industry.name}<span class="accent">.</span></h1><p>{industry.description}</p></div></div>
+  <div class="detail-stats"><div><strong>{industry.companies}</strong><span>Companies</span></div><div><strong>{industry.resources}</strong><span>Resources</span></div><div><strong>{topics.length}</strong><span>Topics</span></div>{(['blog','video','paper','other'] as const).map((t)=><div><strong>{unique.filter(r=>r.type===t).length}</strong><span>{{blog:'Articles',video:'Videos',paper:'Papers',other:'Other'}[t]}</span></div>)}</div>
+  {topics.length>0&&<div class="full-topics"><h2>Topics in this industry</h2><div class="topic-cloud">{topics.map(t=><a class="topic-chip" href={'?topics='+encodeURIComponent(t)+'#explore'}>{topicNames[t]}</a>)}</div></div>}
+ </section>
+ <Directory companies={companies} fixedIndustry={industry.id} heading={'Companies in '+industry.name}/>
+</Layout>

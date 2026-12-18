@@ -1,0 +1,771 @@
+{
+  "Abridge": {
+    "industries": [
+      "healthcare"
+    ]
+  },
+  "Agentic AI Foundation": {
+    "industries": [
+      "open-source-foundations"
+    ]
+  },
+  "AI Hero": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "Airbnb": {
+    "industries": [
+      "travel-hospitality"
+    ],
+    "engineeringBlog": "https://airbnb.tech/"
+  },
+  "Algolia": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Alibaba Cloud": {
+    "industries": [
+      "cloud-infrastructure",
+      "frontier-labs"
+    ]
+  },
+  "Altera.ai": {
+    "industries": [
+      "frontier-labs",
+      "research-education"
+    ]
+  },
+  "Amazon Web Services": {
+    "industries": [
+      "cloud-infrastructure",
+      "enterprise-software-saas"
+    ]
+  },
+  "Anthropic": {
+    "industries": [
+      "frontier-labs"
+    ],
+    "engineeringBlog": "https://www.anthropic.com/engineering"
+  },
+  "ANZ Bank": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "Asana": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Asos": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Atlassian": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Autotrader": {
+    "industries": [
+      "retail-ecommerce",
+      "transportation-mobility"
+    ]
+  },
+  "Back Market": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Baidu": {
+    "industries": [
+      "other",
+      "frontier-labs",
+      "cloud-infrastructure"
+    ]
+  },
+  "Basecamp": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "BlaBlaCar": {
+    "industries": [
+      "transportation-mobility"
+    ]
+  },
+  "Bloomberg": {
+    "industries": [
+      "banking-financial-services",
+      "media-entertainment"
+    ]
+  },
+  "Booking.com": {
+    "industries": [
+      "travel-hospitality"
+    ]
+  },
+  "Box": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Brian Impact Foundation": {
+    "industries": [
+      "open-source-foundations"
+    ]
+  },
+  "Bridgewater Associates": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "Canva": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Capital One": {
+    "industries": [
+      "banking-financial-services",
+      "fintech-payments"
+    ]
+  },
+  "Careem": {
+    "industries": [
+      "transportation-mobility",
+      "fintech-payments"
+    ]
+  },
+  "Checkout.com": {
+    "industries": [
+      "fintech-payments"
+    ]
+  },
+  "Chime": {
+    "industries": [
+      "fintech-payments",
+      "banking-financial-services"
+    ]
+  },
+  "Cisco": {
+    "industries": [
+      "enterprise-software-saas",
+      "telecommunications"
+    ]
+  },
+  "Clay": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Cloudflare": {
+    "industries": [
+      "cloud-infrastructure",
+      "developer-tools"
+    ],
+    "engineeringBlog": "https://blog.cloudflare.com/"
+  },
+  "Coinbase": {
+    "industries": [
+      "fintech-payments"
+    ],
+    "engineeringBlog": "https://www.coinbase.com/blog"
+  },
+  "Cursor": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "Danske Bank": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "Databricks": {
+    "industries": [
+      "cloud-infrastructure"
+    ],
+    "engineeringBlog": "https://www.databricks.com/blog"
+  },
+  "Datadog": {
+    "industries": [
+      "enterprise-software-saas",
+      "developer-tools"
+    ]
+  },
+  "DBS": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "DeepSource": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "DoorDash": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Dream11": {
+    "industries": [
+      "media-entertainment"
+    ]
+  },
+  "Dropbox": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "eBay": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Estee Lauder": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Etsy": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Expedia": {
+    "industries": [
+      "travel-hospitality"
+    ]
+  },
+  "Factory": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "Fastly": {
+    "industries": [
+      "cloud-infrastructure"
+    ]
+  },
+  "Fidelity Investments": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "FINRA": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "GitHub": {
+    "industries": [
+      "developer-tools"
+    ],
+    "engineeringBlog": "https://github.blog/engineering/"
+  },
+  "GitLab": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "GoCardless": {
+    "industries": [
+      "fintech-payments"
+    ]
+  },
+  "GoDaddy": {
+    "industries": [
+      "cloud-infrastructure"
+    ]
+  },
+  "Gojek": {
+    "industries": [
+      "transportation-mobility",
+      "fintech-payments",
+      "retail-ecommerce"
+    ]
+  },
+  "Goldman Sachs": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "Google": {
+    "industries": [
+      "other",
+      "cloud-infrastructure",
+      "frontier-labs"
+    ]
+  },
+  "Grab": {
+    "industries": [
+      "transportation-mobility",
+      "fintech-payments",
+      "retail-ecommerce"
+    ],
+    "engineeringBlog": "https://engineering.grab.com/"
+  },
+  "Grammarly": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Gumroad": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Gusto": {
+    "industries": [
+      "enterprise-software-saas",
+      "fintech-payments"
+    ],
+    "engineeringBlog": "https://engineering.gusto.com/"
+  },
+  "Halodoc": {
+    "industries": [
+      "healthcare"
+    ]
+  },
+  "Heroku": {
+    "industries": [
+      "cloud-infrastructure"
+    ]
+  },
+  "IBM": {
+    "industries": [
+      "enterprise-software-saas",
+      "cloud-infrastructure"
+    ]
+  },
+  "Indeed": {
+    "industries": [
+      "other",
+      "enterprise-software-saas"
+    ]
+  },
+  "Instacart": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Intuit": {
+    "industries": [
+      "enterprise-software-saas",
+      "fintech-payments"
+    ]
+  },
+  "JioCinema (JioHotstar)": {
+    "industries": [
+      "media-entertainment"
+    ]
+  },
+  "JPMorgan Chase": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "Khan Academy": {
+    "industries": [
+      "research-education"
+    ]
+  },
+  "LangChain": {
+    "industries": [
+      "developer-tools",
+      "open-source-foundations"
+    ]
+  },
+  "LATAM Airlines": {
+    "industries": [
+      "transportation-mobility"
+    ]
+  },
+  "LinkedIn": {
+    "industries": [
+      "media-entertainment",
+      "enterprise-software-saas"
+    ]
+  },
+  "Loveholidays": {
+    "industries": [
+      "travel-hospitality"
+    ]
+  },
+  "LSEG": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "Lyft": {
+    "industries": [
+      "transportation-mobility"
+    ]
+  },
+  "Manchester Airports Group": {
+    "industries": [
+      "transportation-mobility"
+    ]
+  },
+  "Mastercard": {
+    "industries": [
+      "fintech-payments"
+    ]
+  },
+  "Mattermost": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Meituan (美团)": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Mercado Libre": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Mercari": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Meta": {
+    "industries": [
+      "media-entertainment",
+      "frontier-labs"
+    ],
+    "engineeringBlog": "https://engineering.fb.com/"
+  },
+  "Microsoft": {
+    "industries": [
+      "enterprise-software-saas",
+      "cloud-infrastructure",
+      "developer-tools"
+    ]
+  },
+  "Miro": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Monday.com": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "MongoDB": {
+    "industries": [
+      "cloud-infrastructure"
+    ]
+  },
+  "Monzo": {
+    "industries": [
+      "fintech-payments",
+      "banking-financial-services"
+    ]
+  },
+  "Moody's": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "Morgan Stanley": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "Nearform": {
+    "industries": [
+      "developer-tools",
+      "enterprise-software-saas"
+    ]
+  },
+  "Netflix": {
+    "industries": [
+      "media-entertainment"
+    ],
+    "engineeringBlog": "https://netflixtechblog.com/"
+  },
+  "New Relic": {
+    "industries": [
+      "enterprise-software-saas",
+      "developer-tools"
+    ]
+  },
+  "Notion": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Nubank": {
+    "industries": [
+      "fintech-payments",
+      "banking-financial-services"
+    ]
+  },
+  "OpenAI": {
+    "industries": [
+      "frontier-labs"
+    ],
+    "engineeringBlog": "https://openai.com/news/engineering/"
+  },
+  "OpenClaw": {
+    "industries": [
+      "open-source-foundations",
+      "developer-tools"
+    ]
+  },
+  "OpenGov": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Oracle": {
+    "industries": [
+      "cloud-infrastructure",
+      "enterprise-software-saas"
+    ]
+  },
+  "Orange": {
+    "industries": [
+      "telecommunications"
+    ]
+  },
+  "PayPal": {
+    "industries": [
+      "fintech-payments"
+    ]
+  },
+  "Paytm": {
+    "industries": [
+      "fintech-payments"
+    ]
+  },
+  "Picnic": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Pinterest": {
+    "industries": [
+      "media-entertainment"
+    ]
+  },
+  "PostHog": {
+    "industries": [
+      "developer-tools",
+      "enterprise-software-saas"
+    ]
+  },
+  "Postman": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "Prudential Financial": {
+    "industries": [
+      "banking-financial-services"
+    ]
+  },
+  "Red Hat": {
+    "industries": [
+      "cloud-infrastructure",
+      "open-source-foundations"
+    ]
+  },
+  "Rippling": {
+    "industries": [
+      "enterprise-software-saas",
+      "fintech-payments"
+    ]
+  },
+  "Robinhood": {
+    "industries": [
+      "fintech-payments"
+    ]
+  },
+  "Salesforce": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Scribd": {
+    "industries": [
+      "media-entertainment",
+      "research-education"
+    ]
+  },
+  "Shopify": {
+    "industries": [
+      "retail-ecommerce",
+      "enterprise-software-saas"
+    ]
+  },
+  "Slack": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Slalom Build": {
+    "industries": [
+      "developer-tools",
+      "enterprise-software-saas"
+    ]
+  },
+  "Sonar": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "SoundCloud": {
+    "industries": [
+      "media-entertainment"
+    ]
+  },
+  "Sourcegraph": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "Spotify": {
+    "industries": [
+      "media-entertainment"
+    ],
+    "engineeringBlog": "https://engineering.atspotify.com/"
+  },
+  "Squarespace": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Stack Overflow": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "Stripe": {
+    "industries": [
+      "fintech-payments"
+    ]
+  },
+  "Target": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Teads": {
+    "industries": [
+      "media-entertainment"
+    ]
+  },
+  "Tesco": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Tessl": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "Tinder": {
+    "industries": [
+      "media-entertainment"
+    ]
+  },
+  "Tokopedia": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Toyota": {
+    "industries": [
+      "transportation-mobility"
+    ]
+  },
+  "Trivago": {
+    "industries": [
+      "travel-hospitality"
+    ]
+  },
+  "Twilio": {
+    "industries": [
+      "enterprise-software-saas",
+      "telecommunications"
+    ]
+  },
+  "Uber": {
+    "industries": [
+      "transportation-mobility",
+      "retail-ecommerce"
+    ],
+    "engineeringBlog": "https://www.uber.com/us/en/blog/engineering/"
+  },
+  "Udemy": {
+    "industries": [
+      "research-education"
+    ]
+  },
+  "Vercel": {
+    "industries": [
+      "cloud-infrastructure",
+      "developer-tools"
+    ],
+    "engineeringBlog": "https://vercel.com/blog/category/engineering"
+  },
+  "Walmart": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Warp": {
+    "industries": [
+      "developer-tools"
+    ]
+  },
+  "WeBank": {
+    "industries": [
+      "banking-financial-services",
+      "fintech-payments"
+    ]
+  },
+  "Wikimedia Foundation": {
+    "industries": [
+      "open-source-foundations"
+    ]
+  },
+  "Wix": {
+    "industries": [
+      "enterprise-software-saas"
+    ]
+  },
+  "Yahoo Finance": {
+    "industries": [
+      "banking-financial-services",
+      "media-entertainment"
+    ]
+  },
+  "Yelp": {
+    "industries": [
+      "media-entertainment"
+    ]
+  },
+  "Zalando": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  },
+  "Zomato": {
+    "industries": [
+      "retail-ecommerce"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+[
+ {"id":"frontier-labs","name":"Frontier Labs","description":"Organizations advancing frontier AI models, reasoning and research."},
+ {"id":"banking-financial-services","name":"Banking and Financial Services","description":"Banks, investment, insurance and financial-market institutions."},
+ {"id":"fintech-payments","name":"Fintech and Payments","description":"Digital finance, payment technology and financial platforms."},
+ {"id":"cloud-infrastructure","name":"Cloud and Infrastructure","description":"Cloud platforms, data infrastructure and distributed systems."},
+ {"id":"enterprise-software-saas","name":"Enterprise Software and SaaS","description":"Software platforms, enterprise services and productivity tools."},
+ {"id":"developer-tools","name":"Developer Tools","description":"Developer experience, software engineering and AI coding tools."},
+ {"id":"retail-ecommerce","name":"Retail and E-commerce","description":"Retailers, marketplaces and commerce platforms."},
+ {"id":"travel-hospitality","name":"Travel and Hospitality","description":"Travel, lodging and tourism organizations."},
+ {"id":"transportation-mobility","name":"Transportation and Mobility","description":"Mobility, logistics, automotive and transportation providers."},
+ {"id":"healthcare","name":"Healthcare","description":"Healthcare and health technology."},
+ {"id":"media-entertainment","name":"Media and Entertainment","description":"Media, content, games, streaming and consumer social platforms."},
+ {"id":"telecommunications","name":"Telecommunications","description":"Communications and network service providers."},
+ {"id":"research-education","name":"Research and Education","description":"Education, research institutions and learning platforms."},
+ {"id":"open-source-foundations","name":"Open Source and Foundations","description":"Open-source projects, nonprofits and community foundations."},
+ {"id":"other","name":"Other","description":"Organizations outside the defined business categories."},
+ {"id":"unclassified","name":"Unclassified","description":"New organizations awaiting editorial industry classification."}
+]

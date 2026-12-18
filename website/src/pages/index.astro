@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Icon from '../components/Icon.astro';
+import IndustryCards from '../components/IndustryCards.astro';
+import Directory from '../components/Directory.astro';
+import {catalog} from '../lib/catalog';
+const {stats}=catalog;
+const metrics=[{value:stats.companies,label:'Companies',icon:'building'},{value:stats.resources,label:'Resources',icon:'book'},{value:stats.topics,label:'Topics',icon:'tag'},{value:stats.industries,label:'Industries',icon:'layers'}];
+const updated=catalog.updatedAt?new Intl.DateTimeFormat('en',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(catalog.updatedAt)):null;
+---
+<Layout title="Applied AI">
+ <section class="hero shell">
+  <div class="hero-content">
+   <h1>AI engineering<br class="hero-break"/> <em>in practice.</em></h1>
+   <p>A collection of real-world AI architectures, engineering practices and lessons from organizations building and operating AI systems at scale.</p>
+   <div class="hero-actions"><a href="#explore" class="button primary">Explore resources <Icon name="arrow"/></a><a href="https://github.com/upgundecha/applied-ai" class="button secondary" target="_blank" rel="noopener noreferrer"><Icon name="github"/> View repository</a></div>
+  </div>
+  <div class="hero-stat-panel">
+   <div class="metric-grid">{metrics.map(m=><div class="metric"><Icon name={m.icon} size={21}/><div class="metric-value">{m.value.toLocaleString('en')}</div><div class="metric-label">{m.label}</div></div>)}</div>
+   <div class="type-summary"><div><span class="type-dot blog"></span><strong>{stats.typeCounts.blog}</strong> articles</div><div><span class="type-dot video"></span><strong>{stats.typeCounts.video}</strong> videos</div><div><span class="type-dot paper"></span><strong>{stats.typeCounts.paper}</strong> papers</div><div><span class="type-dot other"></span><strong>{stats.typeCounts.other}</strong> other</div></div>
+   {updated&&<p class="catalog-date">Catalog updated {updated}</p>}
+  </div>
+ </section>
+ <section class="industries-section"><div class="shell">
+   <div class="section-heading"><div><h2>Explore by industry</h2><p>Discover engineering approaches across sectors.</p></div></div>
+   <IndustryCards limit={6}/>
+ </div></section>
+ <Directory companies={catalog.companies}/>
+</Layout>

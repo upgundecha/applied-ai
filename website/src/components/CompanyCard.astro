@@ -1,0 +1,29 @@
+---
+import type {Company} from '../../scripts/catalog.ts';
+import {companyPath,companyStats,industryNames,firstLetter,types} from '../lib/catalog';
+import TopicCloud from './TopicCloud.astro';
+import Icon from './Icon.astro';
+import {typeCountLabel} from '../lib/ui';
+interface Props {company:Company;mode:'card'|'list'}
+const {company:c,mode}=Astro.props;
+const counts=companyStats(c);
+---
+{mode==='card' ? (
+<article class="company-card" data-company={c.id}>
+ <div class="company-heading">
+  <div class="company-monogram" aria-hidden="true" style={'--hue:'+((c.name.charCodeAt(0)*17)%360)}>{c.logo?<img src={c.logo} alt="" loading="lazy" width="44" height="44"/>:firstLetter(c.name)}</div>
+  <div class="company-identity"><h3><a class="stretched-link" href={companyPath(c.slug)}>{c.name}</a></h3><p class="company-industries">{c.industryIds.map(i=>industryNames[i]).join(' · ')}</p></div>
+  <span class="card-arrow"><Icon name="arrow" size={17}/></span>
+ </div>
+ <div class="company-metrics"><span data-count class="company-count">{c.resources.length}</span><span data-count-label>{c.resources.length===1?'resource':'resources'}</span></div>
+ <div class="resource-breakdown" data-breakdown>{types.filter(t=>counts[t]).map(t=><span>{typeCountLabel(t,counts[t])}</span>)}</div>
+ <TopicCloud ids={c.topicIds}/>
+</article>) : (
+<tr class="company-row" data-company={c.id} data-href={companyPath(c.slug)}>
+ <td><div class="list-company"><div class="company-monogram small" aria-hidden="true" style={'--hue:'+((c.name.charCodeAt(0)*17)%360)}>{c.logo?<img src={c.logo} alt="" loading="lazy" width="32" height="32"/>:firstLetter(c.name)}</div><a href={companyPath(c.slug)}>{c.name}</a></div></td>
+ <td class="list-industry">{c.industryIds.map(i=>industryNames[i]).join(' · ')}</td>
+ <td><div class="list-count" data-count>{c.resources.length}</div><div class="list-count-label" data-count-label>{c.resources.length===1?'resource':'resources'}</div></td>
+ <td><div class="resource-breakdown" data-breakdown>{types.filter(t=>counts[t]).map(t=><span>{typeCountLabel(t,counts[t])}</span>)}</div></td>
+ <td><TopicCloud ids={c.topicIds}/></td>
+ <td class="list-arrow"><Icon name="arrow" size={16}/></td>
+</tr>)}

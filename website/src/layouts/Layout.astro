@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import {path} from '../lib/catalog';
+interface Props {title:string;description?:string}
+const {title,description='Real-world AI engineering practices, architectures and lessons from organizations building AI at scale.'}=Astro.props;
+const canonical=new URL(Astro.url.pathname,Astro.site);
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8" />
+ <meta name="viewport" content="width=device-width,initial-scale=1" />
+ <meta name="description" content={description} />
+ <title>{title==='Applied AI'?title+' — AI engineering in practice':title+' | Applied AI'}</title>
+ <link rel="canonical" href={canonical.href} />
+ <meta property="og:title" content={title+' | Applied AI'} />
+ <meta property="og:description" content={description} />
+ <meta property="og:url" content={canonical.href} />
+ <meta property="og:type" content="website" />
+ <link rel="icon" type="image/svg+xml" href={path('favicon.svg')} />
+ <script is:inline>
+  try { const theme=localStorage.getItem('applied-ai-theme'); if(theme==='dark'||theme==='light') document.documentElement.dataset.theme=theme; else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'; } catch{}
+ </script>
+</head>
+<body>
+ <a class="skip-link" href="#main-content">Skip to content</a>
+ <header class="site-header">
+  <div class="shell header-inner">
+   <a class="wordmark" href={path()} aria-label="Applied AI home">applied<span class="wordmark-dot">.</span>ai</a>
+   <nav class="site-nav" aria-label="Main navigation">
+    <a href={path()+'#explore'}>Explore</a>
+    <a href={path('industries/')}>Industries</a>
+    <a href={path('about/')}>About</a>
+   </nav>
+   <div class="header-actions">
+    <a class="github-link" href="https://github.com/upgundecha/applied-ai" target="_blank" rel="noopener noreferrer"><Icon name="github" size={18}/><span>GitHub</span></a>
+    <a class="contribute-link" href="https://github.com/upgundecha/applied-ai/blob/main/contributing.md" target="_blank" rel="noopener noreferrer">Contribute <Icon name="external" size={14}/></a>
+    <button id="theme-toggle" type="button" class="icon-button" aria-label="Toggle color theme" title="Toggle color theme"><span class="light-icon"><Icon name="moon"/></span><span class="dark-icon"><Icon name="sun"/></span></button>
+   </div>
+  </div>
+ </header>
+ <main id="main-content"><slot/></main>
+ <footer class="footer">
+   <div class="shell footer-inner">
+    <div><a class="wordmark" href={path()}>applied<span class="wordmark-dot">.</span>ai</a><p>A community-curated directory of AI engineering.</p></div>
+    <nav aria-label="Footer navigation"><a href={path('about/')}>About</a><a href="https://github.com/upgundecha/applied-ai/blob/main/contributing.md">Contribute</a><a href="https://github.com/upgundecha/applied-ai">GitHub</a><a href="https://github.com/upgundecha/applied-ai/blob/main/LICENSE">License</a></nav>
+   </div>
+ </footer>
+ <script>
+  const toggle=document.getElementById('theme-toggle');
+  toggle?.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('applied-ai-theme',next)}catch{}});
+ </script>
+</body>
+</html>

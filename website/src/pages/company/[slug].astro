@@ -1,0 +1,50 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import MultiSelect from '../../components/MultiSelect.astro';
+import {catalog,topicNames,industryNames,types,labels,singular,path,industryPath,firstLetter,companyStats,jsonScript} from '../../lib/catalog';
+import type {Company} from '../../../scripts/catalog.ts';
+export function getStaticPaths(){return catalog.companies.map(company=>({params:{slug:company.slug},props:{company}}))}
+const {company:c}=Astro.props as {company:Company};
+const counts=companyStats(c);
+const years=[...new Set(c.resources.map(r=>r.year))].sort((a,b)=>(b??-1)-(a??-1));
+const updated=c.updatedAt?new Intl.DateTimeFormat('en',{dateStyle:'medium',timeZone:'UTC'}).format(new Date(c.updatedAt)):null;
+const data={company:c,topicNames,industryNames};
+---
+<Layout title={c.name+' engineering resources'} description={'Explore '+c.resources.length+' curated applied AI resources associated with '+c.name+'.'}>
+ <section class="shell page-header company-header">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href={path()}>Home</a><span>/</span><a href={path()+'#explore'}>Companies</a><span>/</span><span>{c.name}</span></nav>
+  <div class="detail-heading company-detail-heading">
+   <div class="detail-icon company-detail-icon" aria-hidden="true" style={'--hue:'+((c.name.charCodeAt(0)*17)%360)}>{c.logo?<img src={c.logo} alt="" width="72" height="72"/>:firstLetter(c.name)}</div>
+   <div class="detail-identity"><h1>{c.name}<span class="accent">.</span></h1><div class="industry-links">{c.industryIds.map(i=><a href={industryPath(i)}>{industryNames[i]} <Icon name="arrow" size={13}/></a>)}</div>{c.description&&<p>{c.description}</p>}</div>
+   {c.engineeringBlog&&<a class="button secondary" href={c.engineeringBlog} target="_blank" rel="noopener noreferrer">Engineering blog <Icon name="external" size={16}/></a>}
+  </div>
+  <div class="detail-stats"><div><strong>{c.resources.length}</strong><span>Resources</span></div>{types.filter(t=>counts[t]).map(t=><div><strong>{counts[t]}</strong><span>{labels[t]}</span></div>)}<div><strong>{c.topicIds.length}</strong><span>Topics</span></div></div>
+  {updated&&<p class="catalog-date">Latest resource line updated {updated}</p>}
+ </section>
+ <section class="shell resource-explorer" data-resource-explorer>
+  <div class="full-topics">
+   <h2>All topics <span class="muted">({c.topicIds.length})</span></h2>
+   {c.topicIds.length?<div class="topic-cloud detail-topic-cloud">{c.topicIds.map(t=><button type="button" class="topic-chip clickable" data-topic={t} aria-pressed="false">{topicNames[t]}</button>)}</div>:<p class="muted">No topics have been assigned yet.</p>}
+  </div>
+  <div class="section-heading resource-heading"><div><h2>Resources</h2></div></div>
+  <div class="resource-toolbar">
+   <div class="resource-tabs" role="group" aria-label="Resource type"><button data-resource-type="" type="button" aria-pressed="true">All <span>{c.resources.length}</span></button>{types.filter(t=>counts[t]).map(t=><button data-resource-type={t} type="button" aria-pressed="false">{labels[t]} <span>{counts[t]}</span></button>)}</div>
+   <div class="resource-filter-controls"><label class="search-field"><Icon name="search" size={19}/><span class="sr-only">Search resources</span><input id="resource-search" type="search" placeholder="Search resources…" maxlength="300"/></label><MultiSelect name="topics" label="Topics" options={c.topicIds.map(id=>({value:id,label:topicNames[id]})).sort((a,b)=>a.label.localeCompare(b.label))}/><label class="year-control"><span class="sr-only">Publication year</span><select id="year-filter" aria-label="Publication year"><option value="">All years</option>{years.map(y=><option value={y??'undated'}>{y??'Undated'}</option>)}</select></label><button type="button" id="resource-reset" class="clear-all" hidden>Clear filters</button></div>
+   <p id="resource-count" role="status" aria-live="polite">{c.resources.length} resources</p>
+  </div>
+  <div class="resource-list">
+   {years.map(year=><section class="year-group" data-year={year??'undated'}><h3 class="year-heading">{year??'Undated'}</h3><div>{c.resources.filter(r=>r.year===year).map(r=><article class="resource-row" data-resource={r.id}>
+     <div class="resource-type"><Icon name={r.type==='blog'?'article':r.type==='video'?'video':r.type==='paper'?'paper':'book'} size={18}/></div>
+     <div class="resource-info"><div class="resource-meta"><span class={'resource-type-label '+r.type}>{singular[r.type]}</span><span>{r.source}</span>{r.date&&<time datetime={r.date}>{r.date}</time>}</div><h4><a href={r.url} target="_blank" rel="noopener noreferrer">{r.title}</a></h4><div class="topic-cloud">{r.topicIds.map(id=><span class="topic-chip">{topicNames[id]||id}</span>)}</div></div>
+     <a class="resource-open" href={r.url} target="_blank" rel="noopener noreferrer" aria-label={'Open '+r.title+' in a new tab'}><Icon name="external" size={19}/></a>
+    </article>)}</div></section>)}
+  </div>
+  <div id="resource-empty" class="empty-state" hidden><Icon name="search" size={30}/><h3>No matching resources</h3><p>Clear the filters to explore the full collection.</p><button type="button" data-resource-reset class="button secondary">Clear filters</button></div>
+ </section>
+ <script type="application/json" id="resource-data" set:html={jsonScript(data)}/>
+</Layout>
+<script>
+ import {initResources} from '../../lib/resource-client';
+ initResources();
+</script>

@@ -1,0 +1,19 @@
+---
+import Icon from './Icon.astro';
+interface Option {value:string;label:string;group?:string;count?:number}
+interface Props {name:string;label:string;options:Option[];searchable?:boolean}
+const {name,label,options,searchable=true}=Astro.props;
+---
+<details class="facet" data-facet={name}>
+ <summary class="facet-button"><span>{label}</span><span class="facet-selected" data-facet-count hidden></span><Icon name="chevron" size={15}/></summary>
+ <div class="facet-menu">
+  {searchable&&<label class="facet-search"><Icon name="search" size={15}/><input data-facet-search type="search" placeholder={'Find '+label.toLowerCase()+'…'} aria-label={'Find '+label.toLowerCase()}/></label>}
+  <div class="facet-options" aria-label={label}>
+    {options.map(o=><label class="facet-option" data-option={o.value} data-label={o.label.toLowerCase()}>
+      <input type="checkbox" name={name} value={o.value}/><span>{o.label}</span>{o.count!==undefined&&<span class="facet-number">{o.count}</span>}
+    </label>)}
+    <p class="facet-empty" hidden>No matching options</p>
+  </div>
+  <div class="facet-footer"><button type="button" class="facet-clear" data-clear-facet={name}>Clear {label.toLowerCase()}</button><button type="button" class="facet-done" data-close-facet>Done</button></div>
+ </div>
+</details>
