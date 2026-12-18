@@ -54,7 +54,7 @@ Publication years come from README headings; missing years are shown as Undated.
 - Landing page: repo description, company/resource/topic/industry counts, resource type breakdown, industry navigation and company explorer.
 - Company explorer: search titles, company names, industry names and topic labels; multi-select industries, companies, topics and resource types. Values within one facet are ORed; facets are combined with AND on the same resource. Results show matching counts; total site stats remain global.
 - Card and sortable list views with local preference persistence, five ranked topic tags and a keyboard/touch/mouse accessible +N disclosure. Cards and rows link to company pages.
-- Company pages: counts, industries, all assigned topics, source links, resource type, optional date, year groups and filters.
+- Company pages: counts, industries, all assigned topics, source links, resource types (multi-select), optional date, year groups and filters. Drilling down from either directory layout carries the current search, topics and resource types. The Back to results breadcrumb restores the original directory, filters and sorting; clearing or changing filters inside a company does not change the original directory state.
 - Industry index and industry detail pages; shareable filter/sort URLs; responsive layout, Signal graphite/orange palette with persistent light/dark theme; no remote asset dependencies by default.
 - Alphabetical pagination via Load more; all resources remain available in the static HTML when JavaScript is unavailable. Filtering and saved preferences require JavaScript.
 

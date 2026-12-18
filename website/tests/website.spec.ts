@@ -61,3 +61,51 @@ test('industry routes, theme persistence and viewport',async({page})=>{
  await expect(page.locator('html')).toHaveAttribute('data-theme',theme!);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBe(true);
 });
+
+test('card drill-down keeps search, topics and multiple resource types; return restores original directory filters',async({page})=>{
+ const query='q=OpenAI&industries=frontier-labs&companies=openai&topics=ai-agents&types=blog&types=video&sort=resources';
+ await page.goto('?'+query+'#explore');
+ await expect(page.locator('[data-directory]')).toHaveAttribute('data-ready','true');
+ const card=page.locator('#company-grid [data-company="openai"]');
+ await expect(card).toBeVisible();
+ const expected=Number((await card.locator('[data-count]').innerText()).replace(/,/g,''));
+ expect(expected).toBeGreaterThan(0);
+ await card.getByRole('link',{name:'OpenAI',exact:true}).click();
+ await expect(page.getByLabel('Search resources')).toHaveValue('OpenAI');
+ await expect(page.locator('[data-topic="ai-agents"]')).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('[data-resource-type="blog"]')).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('[data-resource-type="video"]')).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('.resource-row:visible')).toHaveCount(expected);
+ await page.reload();
+ await expect(page.locator('.resource-row:visible')).toHaveCount(expected);
+ await expect(page.locator('[data-resource-type="video"]')).toHaveAttribute('aria-pressed','true');
+ await page.locator('#resource-reset').click();
+ await expect(page.locator('[data-resource-type=""]')).toHaveAttribute('aria-pressed','true');
+ await expect(page.getByLabel('Search resources')).toHaveValue('');
+ await page.getByRole('link',{name:'Back to results'}).click();
+ await expect(page).toHaveURL(new RegExp(query.replace(/[.*+?^$()|[\]\\]/g,'\\$&')));
+ await expect(page.locator('#directory-search')).toHaveValue('OpenAI');
+ await expect(page.locator('#directory-sort')).toHaveValue('resources');
+ await expect(page.locator('#company-grid [data-company]:visible')).toHaveCount(1);
+ await expect(page.locator('#company-grid [data-company="openai"] [data-count]')).toHaveText(String(expected));
+});
+
+test('industry list drill-down and breadcrumb return preserve industry route and filters',async({page})=>{
+ await page.goto('industry/frontier-labs/?companies=openai&topics=ai-agents&types=video&sort=resources#explore');
+ await expect(page.locator('[data-directory]')).toHaveAttribute('data-ready','true');
+ await page.getByRole('button',{name:'List view'}).click();
+ const row=page.locator('#company-table tr[data-company="openai"]');
+ await expect(row).toBeVisible();
+ const expected=Number(await row.locator('[data-count]').innerText());
+ expect(expected).toBeGreaterThan(0);
+ // Clicking the row outside the anchor should carry the same filter context.
+ await row.locator('[data-count]').click();
+ await expect(page.locator('.resource-row:visible')).toHaveCount(expected);
+ await expect(page.locator('[data-resource-type="video"]')).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('[data-topic="ai-agents"]')).toHaveAttribute('aria-pressed','true');
+ await page.getByRole('link',{name:'Back to results'}).click();
+ await expect(page).toHaveURL(/\/industry\/frontier-labs\/\?companies=openai&topics=ai-agents&types=video&sort=resources#explore$/);
+ await expect(row).toBeVisible();
+ await expect(row.locator('[data-count]')).toHaveText(String(expected));
+ await expect(page.getByRole('button',{name:'List view'})).toHaveAttribute('aria-pressed','true');
+});

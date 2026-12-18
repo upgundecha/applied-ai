@@ -36,3 +36,34 @@ export function paramsToFilters(params:URLSearchParams,valid:{industries:string[
  return {q:(params.get('q')||'').slice(0,300),industries:pick('industries',valid.industries),companies:pick('companies',valid.companies),topics:pick('topics',valid.topics),types:pick('types',valid.types),sort:['alpha','alpha-desc','resources','industry','recent'].includes(sort)?sort:'alpha'};
 }
 export function filtersToParams(f:Filters){const p=new URLSearchParams();if(f.q.trim())p.set('q',f.q.trim());for(const k of ['industries','companies','topics','types'] as const)for(const v of f[k])p.append(k,v);if(f.sort!=='alpha')p.set('sort',f.sort);return p;}
+
+// Keep resource filters on drill-down, and retain the original directory state separately.
+// Industry/company selections are implied by the company page; they still belong in the return URL.
+export function companyDetailParams(filters:Filters,fixedIndustry:string|null){
+ const detail=filtersToParams({...emptyFilters(),q:filters.q,topics:filters.topics,types:filters.types});
+ detail.set('from',fixedIndustry||'home');
+ const back=filtersToParams({...filters,industries:fixedIndustry?[]:filters.industries}).toString();
+ if(back)detail.set('back',back);
+ return detail;
+}
+export function resourceDetailFilters(params:URLSearchParams,company:FilterCompany):Filters{
+ const valid={industries:[],companies:[],topics:[...new Set(company.resources.flatMap(r=>r.topicIds))],types:[...new Set(company.resources.map(r=>r.type))]};
+ const f=paramsToFilters(params,valid);
+ // Accept legacy singular type URLs as well as directory multi-select URLs.
+ if(!params.has('types')){const type=params.get('type');f.types=type&&valid.types.includes(type)?[type]:[];}
+ f.year=params.get('year')||'';
+ return f;
+}
+export function resourceDetailParams(filters:Filters,current:URLSearchParams){
+ const p=filtersToParams({...emptyFilters(),q:filters.q,topics:filters.topics,types:filters.types});
+ if(filters.year)p.set('year',filters.year);
+ for(const key of ['from','back'])if(current.has(key))p.set(key,current.get(key)!);
+ return p;
+}
+export function directoryReturnHref(homePath:string,params:URLSearchParams,industryIds:string[]){
+ const from=params.get('from');
+ if(from!=='home'&&(!from||!industryIds.includes(from)))return homePath+'#explore';
+ const directory=from==='home'?homePath:homePath+'industry/'+encodeURIComponent(from)+'/';
+ const query=new URLSearchParams(params.get('back')||'').toString();
+ return directory+(query?'?'+query:'')+'#explore';
+}
