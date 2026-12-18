@@ -28,6 +28,7 @@ test('directory filters, URL, toggles, pagination, company detail and clear',asy
  await page.reload();
  await expect(page.getByRole('button',{name:'List view'})).toHaveAttribute('aria-pressed','true');
  await expect(page.locator('#company-table tbody tr:visible')).toHaveCount(1);
+ await page.getByRole('button',{name:'Card view'}).evaluate(el=>el.scrollIntoView({block:'center',behavior:'instant'}));
  await page.getByRole('button',{name:'Card view'}).click();
  const card=page.locator('#company-grid [data-company="anthropic"]');
  await expect(card.locator('[data-topic-cloud] > .topic-chip')).toHaveCount(5);
