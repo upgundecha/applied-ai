@@ -77,6 +77,7 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [How Airbnb evaluates coding models](https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/)
 * [CASTLE: training natural language search before the first real query](https://medium.com/airbnb-engineering/castle-training-natural-language-search-before-the-first-real-query-3818ef8b4828)
 * [Beyond the model: Engineering AI infra with scientific judgement](https://medium.com/airbnb-engineering/beyond-the-model-engineering-ai-infra-with-scientific-judgement-371316d43261)
 * [Eval-driven development: Lessons from evaluating GenAI at scale](https://medium.com/airbnb-engineering/eval-driven-development-lessons-from-evaluating-genai-at-scale-e817e5ae5788)
@@ -205,6 +206,19 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Anthropic</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
+* [Redesigning source control at Anthropic](https://www.anthropic.com/research/redesigning-source-control)
+* [How Anthropic runs large-scale code migrations with Claude Code](https://claude.com/resources/articles/ai-code-migration)
+
+</details>
+
+<details>
   <summary>ANZ Bank</summary>
 
 ### Blog Posts
@@ -289,6 +303,7 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [The AI SDLC transformation playbook](https://www.atlassian.com/blog/ai-at-work/ai-sdlc-transformation-playbook)
 * [Opening the door to agent autonomy: The architecture behind Rovo’s agent harness](https://www.atlassian.com/blog/rovo/agent-autonomy)
 * [Long Horizon: How Atlassian Built a Reasoning Engine for Complex AI Tasks](https://www.atlassian.com/blog/how-we-build/rovo-long-horizon-reasoning-engine)
 * [From tool to teammate: How one Atlassian team made AI a real coworker](https://www.atlassian.com/blog/context/ai-teammate-context-engineering)
@@ -546,6 +561,18 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Cloudflare</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Scaling MCP adoption: Our reference architecture for simpler, safer and cheaper enterprise deployments of MCP](https://blog.cloudflare.com/enterprise-mcp/)
+* [Code Mode: give agents an entire API in 1,000 tokens](https://blog.cloudflare.com/code-mode-mcp/)
+
+</details>
+
+<details>
   <summary>Coinbase</summary>
 
 ### Blog Posts
@@ -585,6 +612,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Cursor</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [What we’ve learned building cloud agents](https://prod.cursor.com/blog/cloud-agent-lessons)
+
+</details>
+
+<details>
   <summary>Danske Bank</summary>
 
 ### Videos
@@ -608,6 +646,12 @@ The repository covers the lifecycle from experimentation to production: model de
 
 <details>
   <summary>Datadog</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Designing MCP tools for agents: Lessons from building Datadog’s MCP server](https://www.datadoghq.com/blog/engineering/mcp-server-agent-tools/)
 
 ### Videos
 
@@ -637,6 +681,18 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2026
 
 * [DeepSource: Next](https://deepsource.com/blog/deepsource-next)
+
+</details>
+
+<details>
+  <summary>DoorDash</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [How DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
+* [How DoorDash built an AI code reviewer engineers actually listen to](https://careersatdoordash.com/blog/doordash-built-an-ai-code-reviewer-engineers-actually-listen-to/)
 
 </details>
 
@@ -1141,6 +1197,7 @@ The repository covers the lifecycle from experimentation to production: model de
 
 * [The Case for AI Guardrails: How We Switched AI from Copy-Pasta to Building the Way We Want](https://engineering.gusto.com/the-case-for-ai-guardrails-how-we-switched-ai-from-copy-pasta-to-building-the-way-we-want-c4559b820e65)
 * [How Spec-Driven Development Shaped My New Way of Engineering](https://engineering.gusto.com/how-spec-driven-development-shaped-my-new-way-of-engineering-ee0acb6d02b4)
+* [Eval-Driven Design Systems (Part 1)](https://engineering.gusto.com/eval-driven-design-systems-8f781dc2dacb)
 * [Storage Is the Missing Piece for Agent-Built Software](https://engineering.gusto.com/storage-is-the-missing-piece-for-agent-built-software-ede96ac7ac27)
 * [From Prompt to Classifier: A Production Case Study](https://engineering.gusto.com/from-prompt-to-classifier-a-production-case-study-8fbcaca9b1eb)
 * [Universal Document Processing at Gusto: From One-Off Parsers to a Self-Service Platform](https://engineering.gusto.com/universal-document-processing-at-gusto-from-one-off-parsers-to-a-self-service-platform-5be6c9764f09)
@@ -1719,6 +1776,17 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
+  <summary>Nearform</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Cutting an AI agent's cost by 70%, without losing accuracy](https://nearform.com/digital-community/cutting-an-ai-agents-cost-by-70-without-losing-accuracy/)
+
+</details>
+
+<details>
   <summary>Netflix</summary>
 
 ### Blog Posts
@@ -1812,6 +1880,13 @@ The repository covers the lifecycle from experimentation to production: model de
 
 <details>
   <summary>OpenAI</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [How OpenAI’s Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/)
+* [Automating repetitive work at OpenAI with Codex](https://developers.openai.com/blog/automating-repetitive-work-at-openai-with-codex)
 
 ### Videos
 
@@ -1915,6 +1990,7 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2026
 
 * [From Activity to Intent: Generating User Journeys with LLMs](https://medium.com/pinterest-engineering/from-activity-to-intent-generating-user-journeys-with-llms-9652b9417626)
+* [Metrics Board: Building an Agent-ready Metrics Layer](https://medium.com/pinterest-engineering/metrics-board-building-an-agent-ready-metrics-layer-2c8fefe68756)
 * [Building Pinterest’s VLM Serving Stack on NVIDIA Dynamo](https://medium.com/pinterest-engineering/building-pinterests-vlm-serving-stack-on-nvidia-dynamo-0dce6e93d0f3)
 * [Achieving Near-Linear Training Scalability for Pinterest’s Foundation Models](https://medium.com/pinterest-engineering/achieving-near-linear-training-scalability-for-pinterests-foundation-models-14d4f59fe6f6)
 * [Building an MCP Ecosystem at Pinterest](https://medium.com/pinterest-engineering/building-an-mcp-ecosystem-at-pinterest-d881eb4c16f1)
@@ -2161,6 +2237,9 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [Our AI agents broke our rules 83% of the time. This is the reason why.](https://portal.spotify.com/blog/agents-broke-our-rules)
+* [AI Changed How Spotify Builds. What We Learned (and Fixed) About Quality at Higher Velocity](https://engineering.atspotify.com/2026/9/ai-changed-how-spotify-builds-what-we-learned-and-fixed-about-quality-at-higher-velocity)
+* [When Can LLMs Replace Humans in A/B Tests?](https://engineering.atspotify.com/2026/8/when-can-llms-replace-humans-in-a-b-tests)
 * [Coding Is No Longer the Constraint: Scaling Developer Experience to Teams and Agents at Spotify](https://engineering.atspotify.com/2026/6/code-with-claude-coding-is-no-longer-the-constraint)
 * [Background Coding Agents: Supercharging Downstream Consumer Dataset Migrations (Honk, Part 4)](https://engineering.atspotify.com/2026/4/background-coding-agents-dataset-migrations-honk-part-4)
 
@@ -2335,6 +2414,7 @@ The repository covers the lifecycle from experimentation to production: model de
 * [Scaling AI in Legal: Building Uber’s Redlining Agent](https://www.uber.com/us/en/blog/building-ubers-redlining-agent/)
 * [Running a Software Factory Efficiently at Uber Scale](https://www.uber.com/by/en/blog/efficient-software-factory/)
 * [Solving the Identity Crisis for AI Agents](https://www.uber.com/us/en/blog/solving-the-agent-identity-crisis/)
+* [Lessons from Building a First-Pass AI PRD Reviewer at Uber](https://www.uber.com/us/en/blog/first-pass-prd/)
 
 #### 2024
 
@@ -2480,6 +2560,7 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2026
 
 * [Our AI Agent’s Design Looked Complete. 3 Runtime Checks Proved It Wrong](https://www.wix.engineering/post/our-ai-agent-s-design-looked-complete-3-runtime-checks-proved-it-wrong)
+* [Stop Reading Your New Codebase. Start Exploring It](https://www.wix.engineering/posts/stop-reading-your-new-codebase-start-exploring-it)
 * [From Co-Pilot to Full Automation: How Wix Is Embedding AI Agents Across an Engineering Org at Scale](https://www.wix.engineering/post/from-co-pilot-to-full-automation-how-wix-is-embedding-ai-agents-across-an-engineering-org-at-scale)
 * [How We Built the Brain Behind Our Self-Healing System: Context Retrieval at Org Scale](https://www.wix.engineering/posts/how-we-built-the-brain-behind-our-self-healing-system-context-retrieval-at-org-scale)
 * [We Ran 250 AI Agent Evals to Find Out if Skills Beat Docs. The Answer Is More Complicated Than We Expected](https://www.wix.engineering/post/we-ran-250-ai-agent-evals-to-find-out-if-skills-beat-docs-the-answer-is-more-complicated-than-we-ex)
