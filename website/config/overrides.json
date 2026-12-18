@@ -1,0 +1,9 @@
+{
+ "https://www.anthropic.com/research/migrating-api-to-rust":{"topics":["ai-infrastructure","model-serving","resilience"]},
+ "https://www.anthropic.com/research/components-of-agent-memory":{"topics":["agent-memory","context-engineering","ai-agents"]},
+ "https://www.anthropic.com/research/managed-agents":{"topics":["ai-agents","agent-platforms","agent-orchestration","harness-engineering"]},
+ "https://vercel.com/blog/making-every-harness-durable":{"topics":["harness-engineering","resilience","agent-platforms"]},
+ "https://vercel.com/blog/introducing-agent-plugins":{"topics":["agent-skills","mcp","tool-use"]},
+ "https://vercel.com/blog/building-a-software-factory-for-ai-sdk":{"topics":["software-factories","ai-sdlc","agent-evaluation"]},
+ "https://ai.meta.com/results/?content_types%5B0%5D=publication":{"type":"other","title":"Meta AI research publications"}
+}

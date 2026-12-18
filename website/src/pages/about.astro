@@ -1,0 +1,12 @@
+---
+import Layout from '../layouts/Layout.astro';
+import {path} from '../lib/catalog';
+---
+<Layout title="About">
+ <section class="shell page-header about-page"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href={path()}>Home</a><span>/</span><span>About</span></nav><h1>About Applied AI<span class="accent">.</span></h1>
+ <p>A curated directory of engineering practices, architectures and lessons learned from organizations building AI systems in the real world.</p>
+ <h2>How the catalog works</h2><p>The <a href="https://github.com/upgundecha/applied-ai">Applied AI GitHub repository</a> is the source of truth. Every catalog entry links to the original source. The directory is generated from the README, with separately maintained industry metadata and topic rules. Automatically inferred topics can be incomplete; editorial overrides correct them.</p>
+ <h2>Contribute</h2><p>Suggest new resources through the existing GitHub contribution process. When changes are merged, the website is rebuilt automatically. Read the <a href="https://github.com/upgundecha/applied-ai/blob/main/contributing.md">contribution guidelines</a>.</p>
+ <h2>Attribution</h2><p>Resources belong to their respective authors and publishers. The collection links to source material and does not reproduce the articles. The repository's license applies to its curated content and website code as indicated in the repository.</p>
+ </section>
+</Layout>

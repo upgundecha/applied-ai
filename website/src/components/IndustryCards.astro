@@ -1,0 +1,10 @@
+---
+import {industryStats,industryPath,path} from '../lib/catalog';
+import Icon from './Icon.astro';
+interface Props {limit?:number}
+const {limit}=Astro.props;const entries=limit?industryStats.slice(0,limit):industryStats;
+---
+<div class="industry-grid">
+ {entries.map(i=><a class="industry-card" href={industryPath(i.id)}><div class="industry-card-head"><h3>{i.name}</h3><Icon name="arrow" size={15}/></div><p><strong>{i.companies}</strong> {i.companies===1?'company':'companies'} <span>·</span> {i.resources} resources</p></a>)}
+</div>
+{limit&&industryStats.length>limit&&<a class="text-link" href={path('industries/')}>Explore all {industryStats.length} industries <Icon name="arrow" size={16}/></a>}

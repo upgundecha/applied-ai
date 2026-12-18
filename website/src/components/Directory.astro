@@ -1,0 +1,45 @@
+---
+import type {Company} from '../../scripts/catalog.ts';
+import {catalog,topicNames,industryNames,types,labels,jsonScript} from '../lib/catalog';
+import MultiSelect from './MultiSelect.astro';
+import CompanyCard from './CompanyCard.astro';
+import Icon from './Icon.astro';
+interface Props {companies:Company[];fixedIndustry?:string;heading?:string}
+const {companies,fixedIndustry,heading='Explore companies'}=Astro.props;
+const industryOptions=catalog.industries.filter(i=>companies.some(c=>c.industryIds.includes(i.id))).sort((a,b)=>a.name.localeCompare(b.name)).map(i=>({value:i.id,label:i.name,count:companies.filter(c=>c.industryIds.includes(i.id)).length}));
+const topicOptions=catalog.topics.filter(t=>companies.some(c=>c.topicIds.includes(t.id))).sort((a,b)=>a.name.localeCompare(b.name)).map(t=>({value:t.id,label:t.name}));
+const resourceCount=new Set(companies.flatMap(c=>c.resources.map(r=>r.canonicalUrl))).size;
+// Lightweight browser index: no article bodies or per-resource metadata unused by the explorer.
+const data={companies:companies.map(c=>({id:c.id,name:c.name,industryIds:c.industryIds,updatedAt:c.updatedAt,resources:c.resources.map(r=>({title:r.title,url:r.url,canonicalUrl:r.canonicalUrl,type:r.type,topicIds:r.topicIds}))})),topicNames,industryNames,fixedIndustry:fixedIndustry??null,valid:{industries:industryOptions.map(i=>i.value),companies:companies.map(c=>c.id),topics:topicOptions.map(t=>t.value),types:[...types]}};
+---
+<section id="explore" class="directory shell">
+ <div class="section-heading"><div><h2>{heading}</h2><p>Find engineering resources by organization, industry or topic.</p></div></div>
+ <div class="filter-panel" data-directory>
+  <div class="directory-controls">
+   <label class="search-field"><Icon name="search" size={20}/><span class="sr-only">Search companies or resources</span><input id="directory-search" type="search" maxlength="300" placeholder="Search companies or resources…" autocomplete="off"/></label>
+   <div class="facets">
+    {!fixedIndustry&&<MultiSelect name="industries" label="Industries" options={industryOptions}/>}
+    <MultiSelect name="companies" label="Companies" options={companies.map(c=>({value:c.id,label:c.name}))}/>
+    <MultiSelect name="topics" label="Topics" options={topicOptions}/>
+    <MultiSelect name="types" label="Resource types" options={types.map(t=>({value:t,label:labels[t]}))} searchable={false}/>
+   </div>
+   <div class="active-filters" id="active-filters" hidden></div>
+  </div>
+  <div class="results-toolbar">
+   <p id="results-count" role="status" aria-live="polite"><strong>{companies.length}</strong> companies <span>·</span> {resourceCount.toLocaleString('en')} resources</p>
+   <div class="results-actions">
+    <label class="sort-control"><span>Sort by</span><select id="directory-sort" aria-label="Sort companies"><option value="alpha">Name A–Z</option><option value="alpha-desc">Name Z–A</option><option value="resources">Most resources</option><option value="industry">Industry</option><option value="recent">Recently updated</option></select></label>
+    <div class="view-toggle" role="group" aria-label="Company layout"><button type="button" data-view="cards" aria-pressed="true" aria-label="Card view"><Icon name="grid" size={16}/><span>Cards</span></button><button type="button" data-view="list" aria-pressed="false" aria-label="List view"><Icon name="list" size={16}/><span>List</span></button></div>
+   </div>
+  </div>
+  <div id="company-grid" class="company-grid">{companies.map(c=><CompanyCard company={c} mode="card"/>)}</div>
+  <div class="company-table-wrap" id="company-table" hidden><table class="company-table"><thead><tr><th scope="col"><button type="button" data-sort="alpha">Company <Icon name="chevron" size={13}/></button></th><th scope="col"><button type="button" data-sort="industry">Industry <Icon name="chevron" size={13}/></button></th><th scope="col"><button type="button" data-sort="resources">Resources <Icon name="chevron" size={13}/></button></th><th scope="col">Types</th><th scope="col">Topics</th><th scope="col"><span class="sr-only">Open company</span></th></tr></thead><tbody>{companies.map(c=><CompanyCard company={c} mode="list"/>)}</tbody></table></div>
+  <div id="empty-results" class="empty-state" hidden><Icon name="search" size={30}/><h3>No matching companies</h3><p>Try a different search or remove a filter.</p><button class="button secondary" data-clear-all type="button">Clear filters</button></div>
+  <div class="load-container" id="load-container" hidden><button class="button secondary" id="load-more" type="button">Load more companies</button><span id="pagination-label"></span></div>
+ </div>
+ <script type="application/json" id="directory-data" set:html={jsonScript(data)}/>
+</section>
+<script>
+ import {initDirectory} from '../lib/directory-client';
+ initDirectory();
+</script>

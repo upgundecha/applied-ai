@@ -1,0 +1,9 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import IndustryCards from '../../components/IndustryCards.astro';
+import {catalog,path} from '../../lib/catalog';
+---
+<Layout title="Industries" description="Explore AI engineering resources across industries.">
+ <section class="shell page-header"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href={path()}>Home</a><span>/</span><span>Industries</span></nav><h1>Explore by industry<span class="accent">.</span></h1><p>Find real-world AI engineering practices from {catalog.stats.industries} industries. Organizations can belong to more than one industry.</p></section>
+ <section class="shell industry-directory"><IndustryCards/></section>
+</Layout>

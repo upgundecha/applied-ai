@@ -1,0 +1,11 @@
+---
+import {topicNames} from '../lib/catalog';
+interface Props {ids:string[];limit?:number}
+const {ids,limit=5}=Astro.props;
+const visible=ids.slice(0,limit),extra=ids.slice(limit);
+---
+<div class="topic-cloud" data-topic-cloud>
+ {visible.map(id=><span class="topic-chip">{topicNames[id]||id}</span>)}
+ {extra.length>0&&<details class="topic-extra"><summary class="topic-more" aria-label={'Show '+extra.length+' more topics'}>+{extra.length}</summary><div class="topic-popover">{extra.map(id=><span class="topic-chip">{topicNames[id]||id}</span>)}</div></details>}
+ {ids.length===0&&<span class="untagged">Not yet tagged</span>}
+</div>
