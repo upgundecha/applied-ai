@@ -15,6 +15,14 @@ Ensure your pull request adheres to the following guidelines:
 - Within each organization, group blog posts, videos and research papers under their respective resource sections and publication-year headings (`#### YYYY`). List years in strictly descending order (latest first), with each year appearing only once per resource section.
 - Use the publication date of the linked resource, not the date embedded in its URL or the date it was added to this repository. Within a year, prefer newest-first order when publication dates are known.
 
+## Resource selection criteria
+
+Prioritize first-hand accounts of organizations designing, building, evaluating, deploying and operating AI, machine learning and agentic AI systems. Resources should provide at least one of the following: practical engineering insights, architectural decisions and trade-offs, implementation challenges and lessons learned, documented experimental findings, or measurable outcomes.
+
+- Include real-world implementation case studies, production architecture and operational practices, and technical research or experiments with documented findings.
+- Assess vendor-authored technical deep dives and customer case studies on their technical substance and evidence, not on the publisher's identity. They should describe actual implementation experience and offer insights transferable beyond the vendor's products.
+- Exclude product launches, feature announcements, sales-oriented material, product-specific tutorials and generic AI explainers unless they provide substantial, transferable engineering insights supported by actual implementation experience.
+
 Thank you for your suggestions!
 
 ## Updating your PR
