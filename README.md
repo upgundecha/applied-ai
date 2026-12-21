@@ -944,17 +944,6 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
-  <summary>Fastly</summary>
-
-### Blog Posts
-
-#### 2025
-
-* [An Indispensable Pillar of Resilience - The Human](https://www.fastly.com/blog/an-indispensable-pillar-of-resilience-the-human)
-
-</details>
-
-<details>
   <summary>Fidelity Investments</summary>
 
 ### Videos
