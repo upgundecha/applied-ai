@@ -948,11 +948,9 @@ The repository covers the lifecycle from experimentation to production: model de
 
 ### Blog Posts
 
-#### 2026
+#### 2025
 
-* [How to protect your MCP Server with Fastly](https://www.fastly.com/blog/how-to-protect-your-mcp-server-with-fastly)
-* [AI Agents on Fastly Compute: How It Works and What Makes It Secure](https://www.fastly.com/blog/ai-agents-fastly-compute-how-it-works-what-makes-it-secure)
-* [Give AI Agents the Markdown They Actually Want](https://quic.fastly.com/blog/give-ai-agents-markdown-they-actually-want)
+* [An Indispensable Pillar of Resilience - The Human](https://www.fastly.com/blog/an-indispensable-pillar-of-resilience-the-human)
 
 </details>
 
