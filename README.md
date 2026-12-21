@@ -347,17 +347,17 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2024
 
-* [Demystifying Large Language Models (LLM101)](https://engineering.autotrader.co.uk/2024/07/04/llm-101.html)
+* [Demystifying Large Language Models (LLM101)](https://medium.com/autotrader-engineering/demystifying-large-language-models-llm101-cf497b621143)
 * [To App or Not to App (Rapid Data App Prototyping in the ML Experimentation Cycle)](https://engineering.autotrader.co.uk/2024/06/17/to-app-or-not-to-app-rapid-data-app-prototyping-in-the-ml-experimentation-cycle.html)
-* [So many labels, so little time; accelerating our image labelling process](https://engineering.autotrader.co.uk/2024/05/31/image-labels.html)
+* [So many labels, so little time; accelerating our image labelling process](https://medium.com/autotrader-engineering/so-many-labels-so-little-time-accelerating-our-image-labelling-process-ef17fc1e647f)
 
 #### 2023
 
-* [Demonstrating the Value of our Packages](https://engineering.autotrader.co.uk/2023/03/24/demonstrating-the-value-of-our-advertising-packages.html)
+* [Demonstrating the Value of our Packages](https://medium.com/autotrader-engineering/demonstrating-the-value-of-our-packages-db162711cb81)
 
 #### 2022
 
-* [Real-Time Personalisation of Search Results with Auto Trader's Customer Data Platform](https://engineering.autotrader.co.uk/2022/11/23/real-time-personalisation-of-search-results-with-auto-traders-customer-data-platform.html)
+* [Real-Time Personalisation of Search Results with Auto Trader's Customer Data Platform](https://medium.com/autotrader-engineering/real-time-personalisation-of-search-results-with-auto-traders-customer-data-platform-b0f803da3f78)
 
 </details>
 
