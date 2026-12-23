@@ -49,28 +49,6 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
-  <summary>Agentic AI Foundation</summary>
-
-### Videos
-
-#### 2026
-
-* [Build Systems, Not Code — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=ZD9-4fW2HhM)
-
-</details>
-
-<details>
-  <summary>AI Hero</summary>
-
-### Videos
-
-#### 2026
-
-* [Building Great Agent Skills: The Missing Manual — AI Engineer World's Fair 2026](https://www.youtube.com/watch?v=UNzCG3lw6O0)
-
-</details>
-
-<details>
   <summary>Airbnb</summary>
 
 ### Blog Posts
