@@ -391,6 +391,9 @@ The repository covers the lifecycle from experimentation to production: model de
 
 #### 2026
 
+* [From Static Help Content to a RAG-Based Onboarding Agent for Partners](https://booking.ai/from-static-help-content-to-a-rag-based-onboarding-agent-for-partners-f7d5a789c4f7)
+* [Introducing AgentHub: Booking.com Platform for Modular Travel AI Agents](https://booking.ai/introducing-agenthub-booking-com-platform-for-modular-travel-ai-agents-68bc521a0f50)
+* [How we selected the next vector database at Booking.com](https://booking.ai/how-we-selected-the-next-vector-database-at-booking-com-1e738a5e3bb0)
 * [From Traditional ML to AI Agents: How Booking.com Scales AI Observability With Arize AI](https://booking.ai/from-traditional-ml-to-ai-agents-how-booking-com-scales-ai-observability-with-arize-ai-625ac3996c7e)
 * [AI Agent Evaluation: practical tips at Booking.com](https://booking.ai/ai-agent-evaluation-82e781439d97)
 
@@ -475,6 +478,21 @@ The repository covers the lifecycle from experimentation to production: model de
 
 <details>
   <summary>Capital One</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Context engineering: Introducing open-source Context Specs](https://www.capitalone.com/tech/open-source/open-source-context-specs/)
+* [DataAgents: How we turned 9 months of analysis into 10 days](https://www.capitalone.com/tech/ai/data-agents/)
+
+#### 2023
+
+* [Democratizing machine learning](https://www.capitalone.com/tech/machine-learning/democratizing-machine-learning/)
+
+#### 2020
+
+* [Reproducible, distributed machine learning on Kubernetes](https://www.capitalone.com/tech/machine-learning/reproducible-distributed-machine-learning-kubernetes/)
 
 ### Videos
 
@@ -2194,10 +2212,12 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2025
 
 * [The Case for Risk Taking with AI Accelerated Engineering](https://medium.com/slalom-build/the-case-for-ai-accelerated-engineering-risk-taking-and-moving-faster-766a5e3317ce)
+* [Beyond the Demo — Can GenAI Create Your Tests?](https://medium.com/slalom-build/beyond-the-demo-can-genai-create-your-tests-b7da519262f3)
 * [Bringing structure to the unstructured: How TaskStream’s dynamic agents enable controlled agentic workflows](https://medium.com/slalom-build/bringing-structure-to-the-unstructured-how-taskstreams-dynamic-agents-enable-controlled-agentic-5673ead7527e)
 
 #### 2024
 
+* [The Art of Validating Non-deterministic AI Responses](https://medium.com/slalom-build/the-art-of-validating-non-deterministic-ai-responses-5f22c18cb24d)
 * [The Secret to Success in Large-Scale Data Engineering Projects](https://medium.com/slalom-build/the-secret-to-success-in-large-scale-data-engineering-projects-b4698223c1cc)
 * [Generative AI Prompt Engineering: A Balancing Act](https://medium.com/slalom-build/generative-ai-prompt-engineering-a-balancing-act-3c9b2847d14c)
 * [RAG for Quality Engineers](https://medium.com/slalom-build/rag-for-quality-engineers-c5f0828292b1)
@@ -2207,6 +2227,7 @@ The repository covers the lifecycle from experimentation to production: model de
 #### 2023
 
 * [Elevating Conversational AI with Dynamic Data and APIs via OpenAI Function Calling](https://medium.com/slalom-build/elevating-conversational-ai-with-dynamic-data-and-apis-via-openai-function-calling-cad556c01ccf)
+* [Transforming the Employee Feedback Experience](https://medium.com/slalom-build/transforming-the-employee-feedback-experience-f5242020c7dc)
 * [Behind the Large Language Models: Word Embedding](https://medium.com/slalom-build/behind-the-large-language-models-word-embedding-a19587cc8cd4)
 
 </details>
