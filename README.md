@@ -362,17 +362,6 @@ The repository covers the lifecycle from experimentation to production: model de
 </details>
 
 <details>
-  <summary>Basecamp</summary>
-
-### Blog Posts
-
-#### 2026
-
-* [Hot Cell v1.0: Securing Active Storage in the age of AI](https://dev.37signals.com/hot-cell-1-0/)
-
-</details>
-
-<details>
   <summary>BlaBlaCar</summary>
 
 ### Blog Posts
@@ -394,16 +383,6 @@ The repository covers the lifecycle from experimentation to production: model de
 
 </details>
 
-<details>
-  <summary>Bloomberg</summary>
-
-### Blog Posts
-
-#### 2023
-
-* [Introducing BloombergGPT, Bloomberg’s 50-billion parameter large language model, purpose-built from scratch for finance](https://bloomberg.com/company/press/bloomberggpt-50-billion-parameter-llm-tuned-finance)
-
-</details>
 
 <details>
   <summary>Booking.com</summary>
@@ -423,6 +402,12 @@ The repository covers the lifecycle from experimentation to production: model de
 
 <details>
   <summary>Box</summary>
+
+### Blog Posts
+
+#### 2026
+
+* [Building a closed-loop knowledge system for AI-powered IT support at Box](https://blog.box.com/building-closed-loop-knowledge-system-ai-powered-it-support-box)
 
 ### Videos
 
